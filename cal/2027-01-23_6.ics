@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-23_6@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Le Sucre · Skream · Open to Close
+LOCATION:50 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h – 5 h · En ligne uniquement. 14 € avant minuit hors
+  pass Culture\, 18 € après. https://shotgun.live/fr/events/club-23-ja
+ nvier
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

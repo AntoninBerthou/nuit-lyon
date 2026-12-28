@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-02-13_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Le Petit Salon · This Is Hit Machine
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:No2t\, Vyktor Nova · 23 h 30 – 6 h 30 · 11\,99 € avant 
+ 0 h 30\, puis 14\,99 €. https://shotgun.live/fr/events/this-is-hit-mac
+ hine-no2t-vyktor-nova-and-more-4
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

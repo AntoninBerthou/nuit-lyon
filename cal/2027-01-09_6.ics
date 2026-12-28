@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-09_6@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Le Sucre · Cinthie\, Ariane & invités
+LOCATION:50 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h – 5 h · En ligne uniquement. 13 € avant minuit hors
+  pass Culture\, 17 € après. https://shotgun.live/fr/events/club-9-jan
+ vier
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

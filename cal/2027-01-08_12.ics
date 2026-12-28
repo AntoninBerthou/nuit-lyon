@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-08_12@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Arène Club · Bonne Année 2000 Bringue
+LOCATION:11 rue des Trois-Maries\, Lyon 5
+DESCRIPTION:23 h 30 – 6 h 30 · Paliers à 6\,99 € et 10 €\, ou 15 
+ € avec une consommation. Billets gratuits épuisés. https://shotgun.l
+ ive/fr/events/bonne-annee-2000-bringue
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

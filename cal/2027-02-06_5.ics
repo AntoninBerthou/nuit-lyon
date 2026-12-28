@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-02-06_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Le Petit Salon · 23:59 · Vendex\, Coil\, Kickheart
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:Vendex\, Coil\, Kickheart\, Meya\, Gatzz\, W4MS · 23 h 30 
+ – 6 h 30 · 17\,99 € avant 0 h 30\, puis 20\,99 €. https://shotgun
+ .live/fr/events/2359-vendex-coil-kickheart-meya
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

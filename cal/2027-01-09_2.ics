@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-09_2@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Azar · Wildside · Biggest Edition
+LOCATION:52 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h 30 – 6 h · Mendi · Shows et hits commerciaux. Palier
+ s à 9\,99 €\, 11\,99 € et 13\,99 €. https://shotgun.live/fr/event
+ s/wildside-biggest-edition-samedi-9-janvier-azar-club
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

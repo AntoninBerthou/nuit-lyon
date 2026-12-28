@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_17@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Docks Circus · Clubbing Legacy
+LOCATION:45 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h – 6 h · 20 € avant minuit\, puis 25 € ou 30 € s
+ uivant le palier. Le lien gratuit pour les tables ne vaut pas entrée. h
+ ttps://shotgun.live/fr/events/clubbing-legacy-new-year-s-eve
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

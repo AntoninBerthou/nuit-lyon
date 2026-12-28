@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-01_15@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:L’Avenue 45 · Welcome 2027
+LOCATION:45 avenue Albert Einstein\, Villeurbanne
+DESCRIPTION:Dès 23 h · Coss\, Natoxie\, Mike Sign · Entrée gratuite a
+ vant minuit avec prévente Bizouk. Sinon 15 €. https://www.bizouk.com/
+ events/details/welcome-2027/136161
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

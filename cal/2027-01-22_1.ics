@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-22_1@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Drungly · Champagne Problems
+LOCATION:517 route Nationale\, Pusignan
+DESCRIPTION:22 h 30 – 5 h · Entrée offerte à tous avant minuit et ch
+ ampagne offert aux filles selon l’affiche. Sinon Fast Pass avec une co
+ nsommation : paliers à 12\,59 €\, 14\,59 € et 16\,59 €. https://y
+ pl.me/UfZ
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

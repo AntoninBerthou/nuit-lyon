@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_2@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Azar · Casino Royale
+LOCATION:52 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h – 6 h · DJ Sonic · Paliers à 27\,50 €\, 30\,80 
+ € et 33 € épuisés. Dernier palier affiché à 38\,50 €. https://
+ shotgun.live/fr/events/new-year-s-eve-casino-royale
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-08_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Le Petit Salon · 23:59 · Paraçek
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda
+  du Petit Salon. Vérifier le palier restant. https://shotgun.live/fr/ev
+ ents/2359-paracek-the-jakob-sister-jeff-bisous-and-more
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

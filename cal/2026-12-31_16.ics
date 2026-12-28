@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_16@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Queen Club · Jour de l’an 2027
+LOCATION:3 rue Terme\, Lyon 1
+DESCRIPTION:21 h selon GayOut · 15 € avant minuit\, vestiaire inclus. 
+ Tarif après minuit non confirmé. https://www.gayout.com/europe/france/
+ lyon/events/queen-club-jour-de-l-an-2027-2026-12-31
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

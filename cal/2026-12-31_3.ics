@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_3@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Loft · Chaos n°27
+LOCATION:7 rue Renan\, Lyon 7
+DESCRIPTION:25 € avec 2 consommations avant minuit\, ou 1 consommation 
+ après minuit. Horaire non indiqué. https://www.instagram.com/loft_club
+ _lyon_/p/Dhcm-0eP-sz/
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_21@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Selcius · The Grand Finale
+LOCATION:43 quai Rambaud\, Lyon 2
+DESCRIPTION:Clément Chapelle · Minuit – 4 h · 20 € annoncés avec 
+ vestiaire et consommation. Meeps affiche 20\,55 €. https://joinmeeps.c
+ om/fr/event/the-grand-finale-by-selcius-f4xg61w9
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

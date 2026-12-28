@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_12@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Arène Club · Caribbean Flavour
+LOCATION:11 rue des Trois-Maries\, Lyon 5
+DESCRIPTION:Dès 22 h · Préventes à 10\,99 € et 15\,99 € épuisée
+ s. Palier à 20\,99 €\, sur place 25 €. Coupe offerte à minuit. Fin
+  indiquée à 6 h 30 ou 7 h selon la rubrique. https://shotgun.live/fr/e
+ vents/caribbean-flavour-31-12
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

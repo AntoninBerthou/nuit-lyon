@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-01_12@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Arène Club · New Year Arena 2027
+LOCATION:11 rue des Trois-Maries\, Lyon 5
+DESCRIPTION:23 h 30 – 6 h 30 · Suivre les pages Shotgun et Instagram d
+ e l’organisateur. Réserver puis présenter son billet à l’entrée.
+  https://shotgun.live/fr/events/full-commercial-sound-4
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

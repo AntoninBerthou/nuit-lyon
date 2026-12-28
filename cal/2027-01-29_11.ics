@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-29_11@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:La Maison M · Back to French Touch #3
+LOCATION:21 place Gabriel Rambaud\, Lyon 1
+DESCRIPTION:22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet\, 
+ selon disponibilité. Sinon 8\,50 € avec un shot. https://shotgun.live
+ /fr/events/back-to-french-touch-3-100-legende
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

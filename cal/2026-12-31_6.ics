@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_6@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Le Sucre · Garçon Sauvage
+LOCATION:50 quai Rambaud\, Lyon 2
+DESCRIPTION:23 h – 5 h selon Instagram\, 22 h 30 sur le billet · Compl
+ et. Tarif unique de 35 € épuisé. https://shotgun.live/fr/events/club
+ -31-decembre
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

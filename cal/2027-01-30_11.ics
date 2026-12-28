@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-30_11@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:La Maison M · Back to 90/2000 + karaoké
+LOCATION:21 place Gabriel Rambaud\, Lyon 1
+DESCRIPTION:22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet\, 
+ selon disponibilité. Sinon 10\,50 € avec un shot. https://shotgun.liv
+ e/fr/events/back-to-90-2000-karaoke-30-janvier
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

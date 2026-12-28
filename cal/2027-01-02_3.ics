@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-02_3@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Loft · DJ Leska
+LOCATION:7 rue Renan\, Lyon 7
+DESCRIPTION:DJ Leska en invité · Entrée à partir de 15 € avec une c
+ onsommation. Horaire non indiqué. Pièce d’identité exigée. https:/
+ /www.instagram.com/loft_club_lyon_/p/DhclnEcJzZl/
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

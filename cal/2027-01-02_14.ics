@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-02_14@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Le 110.club · From Detroit to Berlin #2
+LOCATION:110 quai de Pierre-Scize\, Lyon 5
+DESCRIPTION:19 h – 1 h · Contribution libre indiquée sur Shotgun. htt
+ ps://shotgun.live/fr/events/from-detroit-to-berlin-2
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

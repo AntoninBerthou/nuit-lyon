@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-01_13@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tank · Techno Tank · Moe b2b Aezr
+LOCATION:45 rue de Gerland\, Lyon 7
+DESCRIPTION:22 h – 4 h · 50 places gratuites avant minuit sur Shotgun\
+ , mise en vente annoncée le 28 décembre à 19 h. Autre quota avant 23 
+ h non valable si complet. Billet ordinaire à 6\,99 €. https://shotgun
+ .live/fr/events/technotank-63
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

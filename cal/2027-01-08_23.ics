@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-08_23@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Six Club · Kyros
+LOCATION:13 place Jules Ferry\, Lyon 6
+DESCRIPTION:Retour annoncé par l’organisateur sur Instagram. Horaire\,
+  prix et billetterie à confirmer. https://www.instagram.com/kyros.lyon/
+ reel/DhYKF09SDAg/
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

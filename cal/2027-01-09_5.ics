@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-09_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Le Petit Salon · This Is Disco · Vyktor Nova
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda
+  du Petit Salon. Vérifier le palier restant. https://shotgun.live/fr/ev
+ ents/this-is-disco-vyktor-nova-and-more-4
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

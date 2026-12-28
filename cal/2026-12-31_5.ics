@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Le Petit Salon · This Is 2027
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:Owenruga\, No2t · Ouverture le 1er janvier à 00 h 30 · Fin
+  à 6 h 30 https://shotgun.live/fr/events/this-is-2027-owenruga-no2t-and
+ -more
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-10_6@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Le Sucre · 44Hz\, Marrøn & Maemm
+LOCATION:50 quai Rambaud\, Lyon 2
+DESCRIPTION:18 h – minuit · Sur place avant 19 h\, selon les places re
+ stantes. Aucune gratuité si complet en prévente. Billet payant à 17 
+ €. https://shotgun.live/fr/events/s-society-10-janvier
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

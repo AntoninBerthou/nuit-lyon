@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-02_22@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Le Plouf · Maman\, j’ai (encore) raté le Nouvel An
+LOCATION:21 quai Victor Augagneur\, Lyon 3
+DESCRIPTION:22 h – 5 h 30 · DJ DRK · Une consommation incluse. Palier
+  à 8 € épuisé. 50 billets à 10 €\, puis 12 €. https://yp.event
+ s/8409ee5c-28e0-46aa-94ba-7c00264e5e10/MAMAN-J-AI-ENCORE-RATE-LE-NOUVEL-
+ AN-Samedi-2-Janvier/ticketing
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

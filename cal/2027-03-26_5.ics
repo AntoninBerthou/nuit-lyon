@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-03-26_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Le Petit Salon · Zoo Corp · Vladimir Cauchemar
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:23 h 30 – 6 h 30 · Vladimir Cauchemar\, Tess Kamu\, Shyko\
+ , We Are Lambda\, ROTM. Tous les paliers sont épuisés. https://shotgun
+ .live/fr/events/vladimir-cauchemar-tess-kamu-shyko-and-more
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

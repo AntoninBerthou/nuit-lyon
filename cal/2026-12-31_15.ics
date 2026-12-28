@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_15@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:L’Avenue 45 · Réveillon 2027
+LOCATION:45 avenue Albert Einstein\, Villeurbanne
+DESCRIPTION:Club de 23 h à 6 h. Dîner dès 19 h à 88 € ou 98 €. Pr
+ ix club seul non indiqué. https://lavenue45.fr/reveillon-du-nouvel-an-2
+ 027/
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-02-05_5@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Le Petit Salon · This Is Rave · Y2K Edition
+LOCATION:3 rue Cronstadt\, Lyon 7
+DESCRIPTION:DJ Salle Défaite\, BST\, ERHA · 23 h 30 – 6 h 30 · 11\,9
+ 9 € avant 0 h 30\, puis 14\,99 €. https://shotgun.live/fr/events/thi
+ s-is-rave-y2k-edition-dj-salle-defaite-bst-and-more
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

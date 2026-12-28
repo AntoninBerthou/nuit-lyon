@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-15_12@nuit.local
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Arène Club · Afro Dynamics
+LOCATION:11 rue des Trois-Maries\, Lyon 5
+DESCRIPTION:23 h 30 – 6 h · Afrobeats\, amapiano\, shatta\, afrohouse\
+ , bouyon\, dancehall. Prévente à 10 €. https://shotgun.live/fr/event
+ s/afro-dynamics
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR
