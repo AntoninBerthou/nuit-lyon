@@ -15,9 +15,27 @@
    "lon": 4.797
   }
  ],
- "version": 1798462061,
- "published": "2026-12-28T12:47:41+00:00",
+ "version": 1798462824,
+ "published": "2026-12-28T13:00:24+00:00",
  "events": [
+  {
+   "date": "2026-12-30",
+   "club": 22,
+   "title": "Miss Rouge · Last Dance",
+   "info": "22 h – 5 h · DJ DRK · Rap FR et US. Billet à 6,99 €.",
+   "tags": [
+    "Rap FR",
+    "Rap US"
+   ],
+   "price": 6.99,
+   "url": "https://show-up.events/events/miss-rouge-mercredi-30-decembre",
+   "source": "Show’up",
+   "status": "club",
+   "ig": "https://www.instagram.com/missrouge.lyon/p/DhdbEo-CCRy/",
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-30-22-eb533bf1.jpg",
+   "changed": "2026-12-28"
+  },
   {
    "date": "2026-12-31",
    "club": 1,
@@ -44,39 +62,43 @@
    "info": "23 h – 6 h · DJ Sonic · Paliers à 27,50 €, 30,80 € et 33 € épuisés. Dernier palier affiché à 38,50 €.",
    "url": "https://shotgun.live/fr/events/new-year-s-eve-casino-royale",
    "source": "Shotgun",
-   "ig": "",
+   "ig": "https://www.instagram.com/azarclub/p/DhQlMOntrGx/",
    "price": 38.5,
    "tags": [],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2026-12-31-2-7d1a2de8.jpg"
+   "art": "affiches/2026-12-31-2-7d1a2de8.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
    "club": 3,
    "title": "Chaos n°27",
-   "info": "25 € avec une consommation selon BeeHive. Horaire à confirmer.",
-   "url": "https://beehiveevents.app/fr/event/152482-chaos-n-27?date=2026-12-31",
-   "source": "BeeHive",
-   "ig": "",
+   "info": "25 € avec 2 consommations avant minuit, ou 1 consommation après minuit. Horaire non indiqué.",
+   "url": "https://www.instagram.com/loft_club_lyon_/p/Dhcm-0eP-sz/",
+   "source": "Instagram",
+   "ig": "https://www.instagram.com/loft_club_lyon_/p/Dhcm-0eP-sz/",
    "price": 25,
    "tags": [],
-   "status": "relay",
+   "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2026-12-31-3-4f3bf9e7.jpg"
+   "art": "affiches/2026-12-31-3-4f3bf9e7.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
    "club": 4,
-   "title": "Réveillon à La Maison",
-   "info": "Dîner à 139 € hors boissons. Accès au club seul et prix d’entrée non confirmés.",
-   "url": "https://www.restaurants10.com/FR/Lyon/1452919935005669/La-Maison",
-   "source": "Annonce relayée",
+   "title": "New Year’s Eve · La Maison",
+   "info": "23 h 30 – 4 h · Deux étages, deux DJ. Billet club à 27 €. Dîner festif avant la soirée.",
+   "url": "https://show-up.events/events/new-year-s-eve-la-maison",
+   "source": "Show’up",
    "ig": "",
-   "price": null,
+   "price": 27,
    "tags": [],
-   "status": "relay",
-   "checked": "2026-12-28"
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-31-4-e3bd8441.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
@@ -103,10 +125,10 @@
    "date": "2026-12-31",
    "club": 6,
    "title": "Garçon Sauvage",
-   "info": "22 h 30 sur le billet, 23 h dans le descriptif · Fin à 5 h · 35 € tarif unique. Liste d’attente.",
+   "info": "23 h – 5 h selon Instagram, 22 h 30 sur le billet · Complet. Tarif unique de 35 € épuisé.",
    "url": "https://shotgun.live/fr/events/club-31-decembre",
    "source": "Shotgun",
-   "ig": "",
+   "ig": "https://www.instagram.com/lesucrelyon/p/DhfO5vxiPEQ/",
    "price": 35,
    "tags": [
     "Électro"
@@ -114,7 +136,8 @@
    "status": "club",
    "checked": "2026-12-28",
    "art": "affiches/2026-12-31-6-e3fda25b.jpg",
-   "sold": true
+   "sold": true,
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
@@ -247,17 +270,18 @@
    "date": "2026-12-31",
    "club": 20,
    "title": "Nouvel An latino",
-   "info": "Accès à partir de 21 h avec le billet à 10 € · Vieux Lyon.",
+   "info": "Accès à partir de 21 h avec le billet à 10 € · Vieux Lyon. Instagram annonce aussi une entrée gratuite avant 18 h.",
    "url": "https://yp.events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feria-Lyon",
    "source": "Yurplan",
-   "ig": "",
+   "ig": "https://www.instagram.com/laferialyon/reel/DhTmTtQxI0B/",
    "price": 10,
    "tags": [
     "Latino"
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2026-12-31-20-a51cdb5d.jpg"
+   "art": "affiches/2026-12-31-20-a51cdb5d.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
@@ -398,7 +422,29 @@
    "status": "club",
    "checked": "2026-12-28",
    "offer": "Quota gratuit à vérifier",
-   "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/SHOT_uk2lff.mov"
+   "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/SHOT_uk2lff.mov",
+   "art": "affiches/2027-01-01-13-e9485e34.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-01",
+   "club": 15,
+   "title": "Welcome 2027",
+   "info": "Dès 23 h · Coss, Natoxie, Mike Sign · Entrée gratuite avant minuit avec prévente Bizouk. Sinon 15 €.",
+   "tags": [
+    "Afrobeat",
+    "Dancehall",
+    "Shatta"
+   ],
+   "price": 0,
+   "free": "Gratuit avant minuit",
+   "url": "https://www.bizouk.com/events/details/welcome-2027/136161",
+   "source": "Bizouk",
+   "status": "club",
+   "ig": "https://www.instagram.com/shams_afk/reel/Dha1uBJhVZE/",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-01-15-b61b4b32.jpg",
+   "changed": "2026-12-28"
   },
   {
    "club": 22,
@@ -448,6 +494,21 @@
    "status": "club",
    "checked": "2026-12-28",
    "art": "affiches/2027-01-02-2-f648a096.jpg"
+  },
+  {
+   "date": "2027-01-02",
+   "club": 3,
+   "title": "DJ Leska",
+   "info": "DJ Leska en invité · Entrée à partir de 15 € avec une consommation. Horaire non indiqué. Pièce d’identité exigée.",
+   "tags": [],
+   "price": 15,
+   "url": "https://www.instagram.com/loft_club_lyon_/p/DhclnEcJzZl/",
+   "source": "Instagram",
+   "status": "club",
+   "ig": "https://www.instagram.com/loft_club_lyon_/p/DhclnEcJzZl/",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-02-3-1af396d4.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-02",
@@ -522,16 +583,18 @@
    "status": "club",
    "checked": "2026-12-28",
    "free": "Gratuit avant 23 h 30",
-   "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/A._Cover_-_2janv_1_nx1fpd.mov"
+   "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/A._Cover_-_2janv_1_nx1fpd.mov",
+   "art": "affiches/2027-01-02-11-6c67e938.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-02",
    "club": 13,
    "title": "Shatank · New Year Edition",
-   "info": "23 h – 4 h · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon dès 7,99 €. 50 places annoncées sur place.",
+   "info": "23 h – 4 h · Mike Sign, MC Mada · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon dès 7,99 €. Un shot offert si tu viens en violet. Billets aussi sur place.",
    "url": "https://shotgun.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-au-tank-73",
    "source": "Shotgun",
-   "ig": "",
+   "ig": "https://www.instagram.com/tank_east_lyon/p/Dhat-3_A1Gs/",
    "price": 2.49,
    "tags": [
     "Shatta",
@@ -544,7 +607,8 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-02-13-de95b30a.jpg"
+   "art": "affiches/2027-01-02-13-de95b30a.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-02",
@@ -624,11 +688,11 @@
    "date": "2027-01-08",
    "club": 1,
    "title": "Bad Royalty",
-   "info": "22 h 30 – 5 h · Fast Pass avec une consommation. Paliers à 12,59 €, 14,59 € et 16,59 €.",
+   "info": "22 h 30 – 5 h · Entrée offerte à tous avant minuit selon l’affiche. Sinon Fast Pass avec une consommation : paliers à 12,59 €, 14,59 € et 16,59 €.",
    "url": "https://ypl.me/UfH",
    "source": "Yurplan",
    "ig": "",
-   "price": 12.59,
+   "price": 0,
    "tags": [
     "Généraliste",
     "Rap FR",
@@ -637,7 +701,9 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-08-1-92aca9b0.jpg"
+   "art": "affiches/2027-01-08-1-92aca9b0.jpg",
+   "free": "Gratuit avant minuit",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-08",
@@ -729,6 +795,23 @@
    "changed": "2026-12-28"
   },
   {
+   "date": "2027-01-08",
+   "club": 23,
+   "title": "Kyros",
+   "info": "Retour annoncé par l’organisateur sur Instagram. Horaire, prix et billetterie à confirmer.",
+   "tags": [
+    "Rap US",
+    "House"
+   ],
+   "price": null,
+   "url": "https://www.instagram.com/kyros.lyon/reel/DhYKF09SDAg/",
+   "source": "Instagram",
+   "status": "relay",
+   "ig": "https://www.instagram.com/kyros.lyon/reel/DhYKF09SDAg/",
+   "checked": "2026-12-28",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-09",
    "club": 1,
    "title": "Dirty Bess",
@@ -761,7 +844,8 @@
    "status": "club",
    "art": "affiches/2027-01-09-2-9f4be635.jpg",
    "checked": "2026-12-28",
-   "changed": "2026-12-28"
+   "changed": "2026-12-28",
+   "ig": "https://www.instagram.com/wildside.lyon/reel/DhdZ6pbAL6-/"
   },
   {
    "date": "2027-01-09",
@@ -849,11 +933,11 @@
    "date": "2027-01-15",
    "club": 1,
    "title": "Babad Influence",
-   "info": "22 h 30 – 5 h · Fast Pass avec une consommation. Paliers à 12,59 €, 14,59 € et 16,59 €.",
+   "info": "22 h 30 – 5 h · Entrée offerte à tous avant minuit selon l’affiche. Sinon Fast Pass avec une consommation : paliers à 12,59 €, 14,59 € et 16,59 €.",
    "url": "https://ypl.me/UfX",
    "source": "Yurplan",
    "ig": "",
-   "price": 12.59,
+   "price": 0,
    "tags": [
     "Généraliste",
     "Rap FR",
@@ -862,7 +946,9 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-15-1-e8d97f23.jpg"
+   "art": "affiches/2027-01-15-1-e8d97f23.jpg",
+   "free": "Gratuit avant minuit",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-15",
@@ -871,7 +957,7 @@
    "info": "23 h 30 – 6 h · Colonel Reyel en live. 14,99 € et 17,99 € épuisés. Paliers à 20,99 € et 21,99 €.",
    "url": "https://shotgun.live/fr/events/old-shcool-showcase-colonel-reyel-azar-club",
    "source": "Shotgun",
-   "ig": "",
+   "ig": "https://www.instagram.com/oldschool.fr/p/DhN53rpPQ27/",
    "price": 20.99,
    "tags": [
     "R&B",
@@ -881,7 +967,8 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-15-2-9e555d27.jpg"
+   "art": "affiches/2027-01-15-2-9e555d27.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-15",
@@ -1068,11 +1155,11 @@
    "date": "2027-01-22",
    "club": 1,
    "title": "Champagne Problems",
-   "info": "22 h 30 – 5 h · Fast Pass avec une consommation. Paliers à 12,59 €, 14,59 € et 16,59 €.",
+   "info": "22 h 30 – 5 h · Entrée offerte à tous avant minuit et champagne offert aux filles selon l’affiche. Sinon Fast Pass avec une consommation : paliers à 12,59 €, 14,59 € et 16,59 €.",
    "url": "https://ypl.me/UfZ",
    "source": "Yurplan",
    "ig": "",
-   "price": 12.59,
+   "price": 0,
    "tags": [
     "Généraliste",
     "Rap FR",
@@ -1081,7 +1168,9 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-22-1-1dfeee36.jpg"
+   "art": "affiches/2027-01-22-1-1dfeee36.jpg",
+   "free": "Gratuit avant minuit",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-22",
@@ -1236,11 +1325,11 @@
    "date": "2027-01-29",
    "club": 1,
    "title": "Dancing Queen",
-   "info": "22 h 30 – 5 h · Consulter la billetterie pour le tarif.",
+   "info": "22 h 30 – 5 h · Entrée offerte à tous avant minuit selon l’affiche. Sinon Fast Pass avec une consommation : paliers à 12,59 €, 14,59 € et 16,59 €.",
    "url": "https://ypl.me/UfK",
    "source": "Yurplan",
    "ig": "",
-   "price": null,
+   "price": 0,
    "tags": [
     "Généraliste",
     "Rap FR",
@@ -1249,7 +1338,9 @@
    ],
    "status": "club",
    "checked": "2026-12-28",
-   "art": "affiches/2027-01-29-1-e78a5a49.jpg"
+   "art": "affiches/2027-01-29-1-e78a5a49.jpg",
+   "free": "Gratuit avant minuit",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-29",
@@ -1385,7 +1476,8 @@
    "art": "affiches/2027-01-31-6-d6057ac9.jpg",
    "url": "https://shotgun.live/events/s-society-31-janvier",
    "free": "Gratuit avant 19 h",
-   "info": "18 h – minuit · Sur place avant 19 h, selon les places restantes. Aucune gratuité si complet en prévente. Billet payant à 15 € annoncé par le club, tarif à confirmer sur Shotgun."
+   "info": "18 h – minuit · Sur place avant 19 h, selon les places restantes. Aucune gratuité si complet en prévente. Billet payant à 15 €.",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-02-05",
