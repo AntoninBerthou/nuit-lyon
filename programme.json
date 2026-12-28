@@ -15,7 +15,7 @@
    "lon": 4.797
   }
  ],
- "version": 1798462949,
+ "version": 1798462950,
  "published": "2026-12-28T13:02:29+00:00",
  "events": [
   {
@@ -1540,7 +1540,6 @@
  "service": {
   "url": "https://thzogauzneupikdyaeck.supabase.co",
   "cle": "sb_publishable_k5rOnr5rcfdYXo4sHGF_ug_rCnXwMn2",
-  "vapid": "BAtBOdTuDXSzOU6pnxlxX6BExpYkeZLLVURCymAtf1ynTN-h0zobFt5XPOWtuCMABYa4x8e0zLYeYsurXe4bKB0",
   "bande": "ra4r7ks53u"
  }
 }
