@@ -8,10 +8,10 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Tank · Techno Tank · Moe b2b Aezr
 LOCATION:45 rue de Gerland\, Lyon 7
-DESCRIPTION:22 h – 4 h · 50 places gratuites avant minuit sur Shotgun\
- , mise en vente annoncée le 28 décembre à 19 h. Autre quota avant 23 
- h non valable si complet. Billet ordinaire à 6\,99 €. https://shotgun
- .live/fr/events/technotank-63
+DESCRIPTION:22 h – 4 h · Les places gratuites avant minuit sont épuis
+ ées. Quota gratuit avant 23 h encore affiché\, non valable si complet.
+  Billet ordinaire à 6\,99 €. https://shotgun.live/fr/events/technotan
+ k-63
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

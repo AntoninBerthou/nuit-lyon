@@ -15,8 +15,8 @@
    "lon": 4.797
   }
  ],
- "version": 1798465395,
- "published": "2026-12-28T13:43:15+00:00",
+ "version": 1798485762,
+ "published": "2026-12-28T19:22:42+00:00",
  "events": [
   {
    "date": "2026-12-30",
@@ -189,10 +189,10 @@
    "date": "2026-12-31",
    "club": 11,
    "title": "New Year’s Eve",
-   "info": "22 h – 4 h · Tous les paliers affichés de 15 à 30 € sont épuisés. Vérifier la liste d’attente.",
+   "info": "22 h – 4 h · Complet, annoncé par La Maison M. Inscription possible sur la liste d’attente.",
    "url": "https://shotgun.live/fr/events/new-year-eve-s-jeudi-31-decembre-la-maison-m",
    "source": "Shotgun",
-   "ig": "https://www.instagram.com/maisonmlyon/p/DgiFTFeijDr/",
+   "ig": "https://www.instagram.com/maisonmlyon/p/Dhf0-fKl7J3/",
    "price": 30,
    "tags": [
     "House",
@@ -205,7 +205,8 @@
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-28"
   },
   {
    "date": "2026-12-31",
@@ -489,7 +490,7 @@
    "date": "2027-01-01",
    "club": 13,
    "title": "Techno Tank · Moe b2b Aezr",
-   "info": "22 h – 4 h · 50 places gratuites avant minuit sur Shotgun, mise en vente annoncée le 28 décembre à 19 h. Autre quota avant 23 h non valable si complet. Billet ordinaire à 6,99 €.",
+   "info": "22 h – 4 h · Les places gratuites avant minuit sont épuisées. Quota gratuit avant 23 h encore affiché, non valable si complet. Billet ordinaire à 6,99 €.",
    "url": "https://shotgun.live/fr/events/technotank-63",
    "source": "Shotgun",
    "ig": "",
@@ -713,6 +714,30 @@
   },
   {
    "date": "2027-01-02",
+   "club": 12,
+   "title": "Ady Boy Birthday",
+   "info": "23 h 30 – 6 h 30 · DJ Boxxi, DJ Kopp, DJ Lucss, MC Davis Mill · Live. 30 entrées gratuites avant 1 h pour les abonnés Shotgun. Sinon 5 €, puis 8 € et 12 €.",
+   "tags": [
+    "Afrobeat",
+    "Afro",
+    "Bouyon",
+    "Shatta"
+   ],
+   "price": 5,
+   "offer": "Quota gratuit à vérifier",
+   "url": "https://shotgun.live/fr/events/full-commercial-sound-5",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-02-12-4922c78d.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-02",
    "club": 13,
    "title": "Shatank · New Year Edition",
    "info": "23 h – 4 h · Mike Sign, MC Mada · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon dès 7,99 €. Un shot offert si tu viens en violet. Billets aussi sur place.",
@@ -802,6 +827,30 @@
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-07",
+   "club": 2,
+   "title": "La Fashion",
+   "info": "23 h 30 – 5 h · Clément Chapelle · Tenue stylée conseillée. Paliers à 6 € et 8 €. Derniers paliers en vente le 30 décembre.",
+   "tags": [
+    "Rap",
+    "Rap US",
+    "R&B",
+    "Commercial"
+   ],
+   "price": 6,
+   "url": "https://shotgun.live/fr/events/la-fashion",
+   "source": "Shotgun",
+   "ig": "https://www.instagram.com/fashion.lyonn/p/DhdTurIgkCv/",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-07-2-23f106a0.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-07",
@@ -1870,5 +1919,11 @@
   "cle": "sb_publishable_k5rOnr5rcfdYXo4sHGF_ug_rCnXwMn2",
   "bande": "ra4r7ks53u"
  },
- "cal": true
+ "cal": true,
+ "annonce": {
+  "cles": [
+   "2027-01-02_12",
+   "2027-01-07_2"
+  ]
+ }
 }
