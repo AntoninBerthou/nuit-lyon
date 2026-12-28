@@ -1,6 +1,22 @@
 {
- "version": 1798461828,
- "published": "2026-12-28T12:43:48+00:00",
+ "clubs": [
+  {
+   "id": 23,
+   "nom": "Six Club",
+   "adresse": "13 place Jules Ferry, Lyon 6",
+   "lat": 45.767,
+   "lon": 4.86
+  },
+  {
+   "id": 24,
+   "nom": "Wood Club",
+   "adresse": "73 rue du Bourbonnais, Lyon 9",
+   "lat": 45.774,
+   "lon": 4.797
+  }
+ ],
+ "version": 1798462061,
+ "published": "2026-12-28T12:47:41+00:00",
  "events": [
   {
    "date": "2026-12-31",
@@ -153,6 +169,37 @@
   },
   {
    "date": "2026-12-31",
+   "club": 13,
+   "title": "Playb*y Tank · New Year Eve",
+   "info": "22 h – 5 h · Dernières places à 35,99 €. Autres paliers épuisés.",
+   "tags": [],
+   "price": 35.99,
+   "url": "https://shotgun.live/fr/events/tanknewyeareve",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-31-13-ac8c6ef7.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2026-12-31",
+   "club": 14,
+   "title": "Dub to Techno",
+   "info": "22 h – 6 h · Ton’S aka Tonio. Tarif unique de 11 € épuisé.",
+   "tags": [
+    "Techno"
+   ],
+   "price": 11,
+   "url": "https://shotgun.live/fr/events/dub-to-techno",
+   "source": "Shotgun",
+   "status": "club",
+   "sold": true,
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-31-14-8b68780a.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2026-12-31",
    "club": 15,
    "title": "Réveillon 2027",
    "info": "Club de 23 h à 6 h. Dîner dès 19 h à 88 € ou 98 €. Prix club seul non indiqué.",
@@ -244,6 +291,37 @@
    "checked": "2026-12-28",
    "url": "https://yp.events/059149d4-fbca-4729-b548-e238da866fa4/LE-NOUVEL-AN-Jeudi-31-Decembre-Reveillon-2027/ticketing",
    "art": "affiches/2026-12-31-22-7ad788b3.jpg"
+  },
+  {
+   "date": "2026-12-31",
+   "club": 23,
+   "title": "New Year’s Eve",
+   "info": "23 h – 5 h · La Marianne · Réservé aux plus de 20 ans. Tous les paliers sont épuisés.",
+   "tags": [
+    "Généraliste"
+   ],
+   "price": 28.35,
+   "url": "https://shotgun.live/fr/events/new-year-s-eve-31-12",
+   "source": "Shotgun",
+   "status": "club",
+   "sold": true,
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-31-23-86079b07.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2026-12-31",
+   "club": 24,
+   "title": "Jour de l’An · Ève",
+   "info": "23 h 30 – 6 h · Billet à 15,75 €. À partir de 20 € sur place.",
+   "tags": [],
+   "price": 15.75,
+   "url": "https://shotgun.live/fr/events/jour-de-lan-eve",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2026-12-31-24-85ee6b0e.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-01",
@@ -563,6 +641,23 @@
   },
   {
    "date": "2027-01-08",
+   "club": 2,
+   "title": "Love Generation 90/2000s",
+   "info": "23 h 30 – 6 h · Dim Atkinson · Paliers à 9,99 €, 11,99 € et 13,99 €. Les 50 billets gratuits sont épuisés.",
+   "tags": [
+    "Disco",
+    "Années 90/2000"
+   ],
+   "price": 9.99,
+   "url": "https://shotgun.live/fr/events/love-generation-vendredi-8-janvier-azar-club",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-08-2-5d494af7.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-08",
    "club": 5,
    "title": "23:59 · Paraçek",
    "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
@@ -601,6 +696,39 @@
    "info": "23 h – 5 h · En ligne uniquement. 12 € avant minuit hors pass Culture, 16 € après."
   },
   {
+   "date": "2027-01-08",
+   "club": 11,
+   "title": "Back to 80’s à 2026",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 8,50 € avec un shot.",
+   "tags": [
+    "Années 80",
+    "Années 90/2000",
+    "Généraliste"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-80-s-a-2026-8-janvier-a-la-maison-m",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-08-11-3fba113d.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-08",
+   "club": 12,
+   "title": "Bonne Année 2000 Bringue",
+   "info": "23 h 30 – 6 h 30 · Paliers à 6,99 € et 10 €, ou 15 € avec une consommation. Billets gratuits épuisés.",
+   "tags": [],
+   "price": 6.99,
+   "url": "https://shotgun.live/fr/events/bonne-annee-2000-bringue",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-08-12-b042901d.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-09",
    "club": 1,
    "title": "Dirty Bess",
@@ -623,12 +751,12 @@
    "date": "2027-01-09",
    "club": 2,
    "title": "Wildside · Biggest Edition",
-   "price": null,
-   "info": "23 h 30 – 6 h · Mendi · Shows et hits commerciaux. Tarif à vérifier sur la billetterie.",
+   "price": 9.99,
+   "info": "23 h 30 – 6 h · Mendi · Shows et hits commerciaux. Paliers à 9,99 €, 11,99 € et 13,99 €.",
    "tags": [
     "Commercial"
    ],
-   "url": "https://r.shotgun.live/fr/events/wildside-biggest-edition-samedi-9-janvier-azar-club",
+   "url": "https://shotgun.live/fr/events/wildside-biggest-edition-samedi-9-janvier-azar-club",
    "source": "Shotgun",
    "status": "club",
    "art": "affiches/2027-01-09-2-9f4be635.jpg",
@@ -670,6 +798,23 @@
    "art": "affiches/2027-01-09-6-c61c9c50.jpg"
   },
   {
+   "date": "2027-01-09",
+   "club": 11,
+   "title": "Back to 90/2000",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 10,50 € avec un shot.",
+   "tags": [
+    "Années 90/2000"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-90-2000-le-9-janvier-maison-m",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-09-11-a268a7e3.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-10",
    "club": 6,
    "title": "44Hz, Marrøn & Maemm",
@@ -685,6 +830,20 @@
    "checked": "2026-12-28",
    "art": "affiches/2027-01-10-6-4e76dbf8.jpg",
    "free": "Gratuit avant 19 h"
+  },
+  {
+   "date": "2027-01-10",
+   "club": 12,
+   "title": "Mirage",
+   "info": "23 h – 6 h · DJ Crux, DJ Lucss, MC White. Billet à 5 €.",
+   "tags": [],
+   "price": 5,
+   "url": "https://shotgun.live/fr/events/mirage-lyon",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-10-12-8a3c6daf.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-15",
@@ -761,6 +920,43 @@
    "info": "23 h – 5 h · En ligne uniquement. 13 € avant minuit hors pass Culture, 17 € après. Le site du club indique 14 / 17 €. Vérifier au paiement."
   },
   {
+   "date": "2027-01-15",
+   "club": 11,
+   "title": "Back to Bad Bunny",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 8,50 € avec un shot.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-bad-bunny-100-reggaeton-latino",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-15-11-c422f8b8.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-15",
+   "club": 12,
+   "title": "Afro Dynamics",
+   "info": "23 h 30 – 6 h · Afrobeats, amapiano, shatta, afrohouse, bouyon, dancehall. Prévente à 10 €.",
+   "tags": [
+    "Afro",
+    "Afrobeat",
+    "Shatta",
+    "Bouyon",
+    "Dancehall"
+   ],
+   "price": 10,
+   "url": "https://shotgun.live/fr/events/afro-dynamics",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-15-12-adf74605.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-16",
    "club": 1,
    "title": "Addiction",
@@ -815,6 +1011,41 @@
    "status": "club",
    "checked": "2026-12-28",
    "art": "affiches/2027-01-16-6-d0d767b6.jpg"
+  },
+  {
+   "date": "2027-01-16",
+   "club": 11,
+   "title": "Back to 90/2000 + karaoké",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 10,50 € avec un shot.",
+   "tags": [
+    "Années 90/2000"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-90-2000-karaoke-16-janvier",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-16-11-a739be22.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-01-16",
+   "club": 14,
+   "title": "Hi Potent x 110 Club",
+   "info": "21 h – 4 h · C’est Elle Aime, Enzo b2b Big Knob, Mux Wax, Toofoulk, Evangelina. Prix libre à partir de 5 €.",
+   "tags": [
+    "Techno",
+    "Progressive house"
+   ],
+   "price": 5,
+   "url": "https://shotgun.live/fr/events/hi-potent-x-110-club",
+   "source": "Shotgun",
+   "status": "club",
+   "offer": "Prix libre",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-16-14-2428ffb4.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-17",
@@ -891,6 +1122,25 @@
    "art": "affiches/2027-01-22-6-346e31a2.jpg"
   },
   {
+   "date": "2027-01-22",
+   "club": 11,
+   "title": "Back to 80’s à 2026",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 8,50 € avec un shot.",
+   "tags": [
+    "Années 80",
+    "Années 90/2000",
+    "Généraliste"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-80-s-a-2026-22-janvier-a-la-maison-m",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-22-11-30042960.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-23",
    "club": 1,
    "title": "Shake It",
@@ -946,6 +1196,23 @@
    "status": "club",
    "checked": "2026-12-28",
    "art": "affiches/2027-01-23-6-c1f8653e.jpg"
+  },
+  {
+   "date": "2027-01-23",
+   "club": 11,
+   "title": "Back to 90/2000",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 10,50 € avec un shot.",
+   "tags": [
+    "Années 90/2000"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-90-2000-le-23-janvier-maison-m",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-23-11-d20a3a17.jpg",
+   "changed": "2026-12-28"
   },
   {
    "date": "2027-01-24",
@@ -1020,6 +1287,24 @@
    "info": "23 h – 5 h · Programmation détaillée à venir."
   },
   {
+   "date": "2027-01-29",
+   "club": 11,
+   "title": "Back to French Touch #3",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 8,50 € avec un shot.",
+   "tags": [
+    "Électro",
+    "House"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-french-touch-3-100-legende",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-29-11-52017475.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-30",
    "club": 1,
    "title": "Masquarade",
@@ -1069,6 +1354,23 @@
    "info": "23 h – 5 h · En ligne uniquement. 11 € avant minuit hors pass Culture, 15 € après. Le site du club indique 10 / 14 €. Vérifier au paiement."
   },
   {
+   "date": "2027-01-30",
+   "club": 11,
+   "title": "Back to 90/2000 + karaoké",
+   "info": "22 h – 4 h · Entrée gratuite avant 23 h 30 avec billet, selon disponibilité. Sinon 10,50 € avec un shot.",
+   "tags": [
+    "Années 90/2000"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/back-to-90-2000-karaoke-30-janvier",
+   "source": "Shotgun",
+   "status": "club",
+   "free": "Gratuit avant 23 h 30",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-01-30-11-27a25101.jpg",
+   "changed": "2026-12-28"
+  },
+  {
    "date": "2027-01-31",
    "title": "S.society · Majes, Dica & Eniram",
    "club": 6,
@@ -1084,6 +1386,63 @@
    "url": "https://shotgun.live/events/s-society-31-janvier",
    "free": "Gratuit avant 19 h",
    "info": "18 h – minuit · Sur place avant 19 h, selon les places restantes. Aucune gratuité si complet en prévente. Billet payant à 15 € annoncé par le club, tarif à confirmer sur Shotgun."
+  },
+  {
+   "date": "2027-02-05",
+   "club": 5,
+   "title": "This Is Rave · Y2K Edition",
+   "info": "DJ Salle Défaite, BST, ERHA · 23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
+   "tags": [],
+   "price": 11.99,
+   "url": "https://shotgun.live/fr/events/this-is-rave-y2k-edition-dj-salle-defaite-bst-and-more",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-02-05-5-3349e56f.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-02-06",
+   "club": 5,
+   "title": "23:59 · Vendex, Coil, Kickheart",
+   "info": "Vendex, Coil, Kickheart, Meya, Gatzz, W4MS · 23 h 30 – 6 h 30 · 17,99 € avant 0 h 30, puis 20,99 €.",
+   "tags": [],
+   "price": 17.99,
+   "url": "https://shotgun.live/fr/events/2359-vendex-coil-kickheart-meya",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-02-06-5-e7a7e637.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-02-13",
+   "club": 5,
+   "title": "This Is Hit Machine",
+   "info": "No2t, Vyktor Nova · 23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
+   "tags": [],
+   "price": 11.99,
+   "url": "https://shotgun.live/fr/events/this-is-hit-machine-no2t-vyktor-nova-and-more-4",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-28",
+   "art": "affiches/2027-02-13-5-3654b5c4.jpg",
+   "changed": "2026-12-28"
+  },
+  {
+   "date": "2027-03-26",
+   "club": 5,
+   "title": "Zoo Corp · Vladimir Cauchemar",
+   "info": "23 h 30 – 6 h 30 · Vladimir Cauchemar, Tess Kamu, Shyko, We Are Lambda, ROTM. Tous les paliers sont épuisés.",
+   "tags": [],
+   "price": 29.99,
+   "url": "https://shotgun.live/fr/events/vladimir-cauchemar-tess-kamu-shyko-and-more",
+   "source": "Shotgun",
+   "status": "club",
+   "sold": true,
+   "checked": "2026-12-28",
+   "art": "affiches/2027-03-26-5-b260882d.jpg",
+   "changed": "2026-12-28"
   }
  ]
 }
