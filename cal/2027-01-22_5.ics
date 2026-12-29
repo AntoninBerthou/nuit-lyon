@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-22_5@nuit.local
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Le Petit Salon · Juicy · Lola Cerise
 LOCATION:3 rue Cronstadt\, Lyon 7
-DESCRIPTION:23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda
-  du Petit Salon. Vérifier le palier restant. https://shotgun.live/fr/ev
- ents/juicy-eargasm-god-lola-cerise-area-one-an-more
+DESCRIPTION:23 h 30 – 6 h 30 · 15\,99 € avant 0 h 30\, puis 19\,99 
+ €. https://shotgun.live/fr/events/juicy-eargasm-god-lola-cerise-area-o
+ ne-an-more
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

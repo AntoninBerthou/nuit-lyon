@@ -3,15 +3,16 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2026-12-31_20@nuit.local
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:La Feria · Nouvel An latino
 LOCATION:13 quai Romain Rolland\, Lyon 5
 DESCRIPTION:Accès à partir de 21 h avec le billet à 10 € · Vieux Ly
- on. Instagram annonce aussi une entrée gratuite avant 18 h. https://yp.
- events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feria-
- Lyon
+ on. Instagram annonce aussi une entrée gratuite avant 18 h. Show de sax
+ ophone. Il ne reste que quelques places\, d’après La Feria. https://y
+ p.events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feri
+ a-Lyon
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

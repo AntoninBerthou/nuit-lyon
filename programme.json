@@ -15,9 +15,53 @@
    "lon": 4.797
   }
  ],
- "version": 1798485762,
- "published": "2026-12-28T19:22:42+00:00",
+ "version": 1798539588,
+ "published": "2026-12-29T10:19:48+00:00",
  "events": [
+  {
+   "date": "2026-12-29",
+   "club": 20,
+   "title": "Soirée latina",
+   "info": "20 h 30 – 5 h · DJ Lucas · Entrée gratuite.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "ig": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "source": "Instagram",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2026-12-29-20-7bbdd482.jpg",
+   "dim": [
+    954,
+    1200
+   ],
+   "changed": "2026-12-29"
+  },
+  {
+   "date": "2026-12-30",
+   "club": 20,
+   "title": "Soirée latina",
+   "info": "20 h 30 – 5 h · DJ Lucas · Entrée gratuite. Match Arsenal – Real Madrid diffusé à 21 h.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "ig": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "source": "Instagram",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2026-12-30-20-5cc4e2e8.jpg",
+   "dim": [
+    954,
+    1200
+   ],
+   "changed": "2026-12-29"
+  },
   {
    "date": "2026-12-30",
    "club": 22,
@@ -32,7 +76,7 @@
    "source": "Show’up",
    "status": "club",
    "ig": "https://www.instagram.com/missrouge.lyon/p/DhdbEo-CCRy/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-30-22-eb533bf1.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -56,7 +100,7 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-1-b6aee3c7.jpg",
    "dim": [
     1200,
@@ -74,7 +118,7 @@
    "price": 38.5,
    "tags": [],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-2-7d1a2de8.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -105,20 +149,21 @@
    "date": "2026-12-31",
    "club": 4,
    "title": "New Year’s Eve · La Maison",
-   "info": "23 h 30 – 4 h · Deux étages, deux DJ. Billet club à 27 €. Dîner festif avant la soirée.",
+   "info": "23 h 30 – 4 h · Deux étages, deux DJ. Complet sur Show’up, billet club à 27 € épuisé. Inscription possible sur la liste d’attente.",
    "url": "https://show-up.events/events/new-year-s-eve-la-maison",
    "source": "Show’up",
    "ig": "",
    "price": 27,
    "tags": [],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-4-e3bd8441.jpg",
-   "changed": "2026-12-28",
+   "changed": "2026-12-29",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "sold": true
   },
   {
    "date": "2026-12-31",
@@ -138,7 +183,7 @@
     "Hard Bounce"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-5-e2b4151d.jpg",
    "dim": [
     1200,
@@ -158,7 +203,7 @@
     "Électro"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-6-e3fda25b.jpg",
    "sold": true,
    "changed": "2026-12-28",
@@ -178,7 +223,7 @@
    "price": null,
    "tags": [],
    "status": "relay",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-7-21e66886.jpg",
    "dim": [
     674,
@@ -199,7 +244,7 @@
     "Électro"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-11-d4759bc2.jpg",
    "sold": true,
    "dim": [
@@ -224,7 +269,7 @@
     "Bouyon"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-12-fa92720a.jpg",
    "dim": [
     1200,
@@ -241,7 +286,7 @@
    "url": "https://shotgun.live/fr/events/tanknewyeareve",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-13-ac8c6ef7.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -262,7 +307,7 @@
    "source": "Shotgun",
    "status": "club",
    "sold": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-14-8b68780a.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -281,7 +326,7 @@
    "price": null,
    "tags": [],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-15-aebcc772.jpg",
    "dim": [
     1200,
@@ -316,7 +361,7 @@
     "Dance"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-17-622aef45.jpg",
    "dim": [
     1200,
@@ -327,7 +372,7 @@
    "date": "2026-12-31",
    "club": 20,
    "title": "Nouvel An latino",
-   "info": "Accès à partir de 21 h avec le billet à 10 € · Vieux Lyon. Instagram annonce aussi une entrée gratuite avant 18 h.",
+   "info": "Accès à partir de 21 h avec le billet à 10 € · Vieux Lyon. Instagram annonce aussi une entrée gratuite avant 18 h. Show de saxophone. Il ne reste que quelques places, d’après La Feria.",
    "url": "https://yp.events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feria-Lyon",
    "source": "Yurplan",
    "ig": "https://www.instagram.com/laferialyon/reel/DhTmTtQxI0B/",
@@ -336,9 +381,9 @@
     "Latino"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-20-a51cdb5d.jpg",
-   "changed": "2026-12-28",
+   "changed": "2026-12-29",
    "dim": [
     1200,
     674
@@ -358,7 +403,7 @@
     "Électro"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-21-e29160f1.jpg",
    "dim": [
     1200,
@@ -377,7 +422,7 @@
    ],
    "source": "Yurplan",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://yp.events/059149d4-fbca-4729-b548-e238da866fa4/LE-NOUVEL-AN-Jeudi-31-Decembre-Reveillon-2027/ticketing",
    "art": "affiches/2026-12-31-22-7ad788b3.jpg",
    "dim": [
@@ -398,7 +443,7 @@
    "source": "Shotgun",
    "status": "club",
    "sold": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-23-86079b07.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -410,15 +455,15 @@
    "date": "2026-12-31",
    "club": 24,
    "title": "Jour de l’An · Ève",
-   "info": "23 h 30 – 6 h · Billet à 15,75 €. À partir de 20 € sur place.",
+   "info": "23 h 30 – 6 h · Billet à 15,75 €, puis dernier palier à 21 €. À partir de 25 € sur place.",
    "tags": [],
    "price": 15.75,
    "url": "https://shotgun.live/fr/events/jour-de-lan-eve",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2026-12-31-24-85ee6b0e.jpg",
-   "changed": "2026-12-28",
+   "changed": "2026-12-29",
    "dim": [
     1200,
     675
@@ -440,7 +485,7 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-01-1-a998407b.jpg",
    "dim": [
     1200,
@@ -478,7 +523,7 @@
     "Bouyon"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-01-12-79b9d045.jpg",
    "free": "Gratuit sur inscription",
    "dim": [
@@ -505,7 +550,7 @@
     "Hardtek"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "offer": "Quota gratuit à vérifier",
    "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/SHOT_uk2lff.mov",
    "art": "affiches/2027-01-01-13-e9485e34.jpg",
@@ -531,13 +576,35 @@
    "source": "Bizouk",
    "status": "club",
    "ig": "https://www.instagram.com/shams_afk/reel/Dha1uBJhVZE/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-01-15-b61b4b32.jpg",
    "changed": "2026-12-28",
    "dim": [
     960,
     1200
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "club": 20,
+   "title": "Soirée latina",
+   "info": "22 h – 6 h · Entrée gratuite.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "ig": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "source": "Instagram",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2027-01-01-20-2b5d9285.jpg",
+   "dim": [
+    954,
+    1200
+   ],
+   "changed": "2026-12-29"
   },
   {
    "club": 22,
@@ -551,7 +618,7 @@
    ],
    "source": "Yurplan",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://yp.events/bd7d6a87-ba70-4e67-9c4b-d26180cabf85/MAMAN-J-AI-RATE-LE-NOUVEL-AN-Vendredi-1er-Janvier/ticketing",
    "art": "affiches/2027-01-01-22-7a6672cd.jpg",
    "dim": [
@@ -575,7 +642,7 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-1-43e4326c.jpg",
    "dim": [
     1200,
@@ -593,7 +660,7 @@
    "price": 9.99,
    "tags": [],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-2-f648a096.jpg",
    "dim": [
     1200,
@@ -623,7 +690,7 @@
    "date": "2027-01-02",
    "club": 5,
    "title": "This Is Rave · Escurø",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
    "url": "https://shotgun.live/fr/events/this-is-rave-escuro-mauve-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -633,12 +700,13 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-5-19e55457.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-02",
@@ -656,7 +724,7 @@
     "Braindance"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-6-81a7eb17.jpg",
    "dim": [
     1200,
@@ -677,7 +745,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-8-26d45398.jpg",
    "dim": [
     1200,
@@ -702,7 +770,7 @@
     "R&B"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "free": "Gratuit avant 23 h 30",
    "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/A._Cover_-_2janv_1_nx1fpd.mov",
    "art": "affiches/2027-01-02-11-6c67e938.jpg",
@@ -728,7 +796,7 @@
    "url": "https://shotgun.live/fr/events/full-commercial-sound-5",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-12-4922c78d.jpg",
    "dim": [
     1200,
@@ -755,7 +823,7 @@
     "Rap"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-13-de95b30a.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -777,13 +845,35 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-02-14-6d8fc255.jpg",
    "offer": "Prix libre",
    "dim": [
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "club": 20,
+   "title": "Soirée latina",
+   "info": "23 h 30 – 5 h · DJ Lucas · Entrée gratuite.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "ig": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "source": "Instagram",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2027-01-02-20-acd96a2f.jpg",
+   "dim": [
+    954,
+    1200
+   ],
+   "changed": "2026-12-29"
   },
   {
    "club": 22,
@@ -797,7 +887,7 @@
    ],
    "source": "Yurplan",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://yp.events/8409ee5c-28e0-46aa-94ba-7c00264e5e10/MAMAN-J-AI-ENCORE-RATE-LE-NOUVEL-AN-Samedi-2-Janvier/ticketing",
    "art": "affiches/2027-01-02-22-794f3523.jpg",
    "dim": [
@@ -820,13 +910,35 @@
     "Bounce"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-03-6-5da5da94.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-03",
+   "club": 20,
+   "title": "Domingos Sociales",
+   "info": "23 h 30 – 5 h · DJ Lucas · Entrée gratuite. Cours de bachata payants avant la soirée, à 19 h et 20 h.",
+   "tags": [
+    "Latino"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "ig": "https://www.instagram.com/laferialyon/p/DhhrMepIBm7/",
+   "source": "Instagram",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2027-01-03-20-bf2751c0.jpg",
+   "dim": [
+    954,
+    1200
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-07",
@@ -844,7 +956,7 @@
    "source": "Shotgun",
    "ig": "https://www.instagram.com/fashion.lyonn/p/DhdTurIgkCv/",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-07-2-23f106a0.jpg",
    "dim": [
     1200,
@@ -869,7 +981,7 @@
     "Dance"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-07-3-196fb26c.jpg",
    "free": "Gratuit avant 00 h 30",
    "dim": [
@@ -915,7 +1027,7 @@
    "url": "https://shotgun.live/fr/events/love-generation-vendredi-8-janvier-azar-club",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-08-2-5d494af7.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -927,7 +1039,7 @@
    "date": "2027-01-08",
    "club": 5,
    "title": "23:59 · Paraçek",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 22,99 € avant 0 h 30, puis 25,99 €.",
    "url": "https://shotgun.live/fr/events/2359-paracek-the-jakob-sister-jeff-bisous-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -942,12 +1054,13 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-08-5-631f1112.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-08",
@@ -959,7 +1072,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "price": 12,
    "source": "Shotgun",
    "art": "affiches/2027-01-08-6-1fc42dd3.jpg",
@@ -985,7 +1098,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-08-11-3fba113d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1003,7 +1116,7 @@
    "url": "https://shotgun.live/fr/events/bonne-annee-2000-bringue",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-08-12-b042901d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1064,7 +1177,7 @@
    "source": "Shotgun",
    "status": "club",
    "art": "affiches/2027-01-09-2-9f4be635.jpg",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "changed": "2026-12-28",
    "ig": "https://www.instagram.com/wildside.lyon/reel/DhdZ6pbAL6-/",
    "dim": [
@@ -1076,7 +1189,7 @@
    "date": "2027-01-09",
    "club": 5,
    "title": "This Is Disco · Vyktor Nova",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
    "url": "https://shotgun.live/fr/events/this-is-disco-vyktor-nova-and-more-4",
    "source": "Shotgun",
    "ig": "",
@@ -1087,12 +1200,13 @@
     "Dance"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-09-5-1506fa6d.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-09",
@@ -1107,7 +1221,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-09-6-c61c9c50.jpg",
    "dim": [
     1200,
@@ -1127,7 +1241,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-09-11-a268a7e3.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1148,7 +1262,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-10-6-4e76dbf8.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1166,7 +1280,7 @@
    "url": "https://shotgun.live/fr/events/mirage-lyon",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-10-12-8a3c6daf.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1215,7 +1329,7 @@
     "Années 2000"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-15-2-9e555d27.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1227,7 +1341,7 @@
    "date": "2027-01-15",
    "club": 5,
    "title": "Encore · Davyboi",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 17,99 € avant 0 h 30, puis 21,99 €.",
    "url": "https://shotgun.live/fr/events/encore-davyboi-paralich-zadix-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -1239,12 +1353,13 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-15-5-24f284bc.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-15",
@@ -1256,7 +1371,7 @@
     "Hyperpop"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "price": 13,
    "source": "Shotgun",
    "art": "affiches/2027-01-15-6-2585a740.jpg",
@@ -1280,7 +1395,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-15-11-c422f8b8.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1304,7 +1419,7 @@
    "url": "https://shotgun.live/fr/events/afro-dynamics",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-15-12-adf74605.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1339,7 +1454,7 @@
    "date": "2027-01-16",
    "club": 5,
    "title": "This Is Rave · Eder",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
    "url": "https://shotgun.live/fr/events/this-is-rave-eder-krn-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -1352,12 +1467,13 @@
     "Melodic House & Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-16-5-afe3f209.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-16",
@@ -1373,7 +1489,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-16-6-d0d767b6.jpg",
    "dim": [
     1200,
@@ -1393,7 +1509,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-16-11-a739be22.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1415,7 +1531,7 @@
    "source": "Shotgun",
    "status": "club",
    "offer": "Prix libre",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-16-14-2428ffb4.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1436,7 +1552,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-17-6-503ea5f0.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1473,7 +1589,7 @@
    "date": "2027-01-22",
    "club": 5,
    "title": "Juicy · Lola Cerise",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 15,99 € avant 0 h 30, puis 19,99 €.",
    "url": "https://shotgun.live/fr/events/juicy-eargasm-god-lola-cerise-area-one-an-more",
    "source": "Shotgun",
    "ig": "",
@@ -1486,12 +1602,13 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-22-5-6f3e4980.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-22",
@@ -1508,7 +1625,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-22-6-346e31a2.jpg",
    "dim": [
     1200,
@@ -1530,7 +1647,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-22-11-30042960.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1565,7 +1682,7 @@
    "date": "2027-01-23",
    "club": 5,
    "title": "This Is Rave · Papa Sucre",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 11,99 € avant 0 h 30, puis 14,99 €.",
    "url": "https://shotgun.live/fr/events/this-is-rave-papa-sucre-mc-jul-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -1578,12 +1695,13 @@
     "Tech House"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-23-5-8eefbb09.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-23",
@@ -1600,7 +1718,7 @@
     "UK house"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-23-6-c1f8653e.jpg",
    "dim": [
     1200,
@@ -1620,7 +1738,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-23-11-d20a3a17.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1642,7 +1760,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-24-6-bb4def79.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1679,7 +1797,7 @@
    "date": "2027-01-29",
    "club": 5,
    "title": "Monochromi #22 · Cera Khin",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 14,99 € avant 0 h 30, puis 18,99 €.",
    "url": "https://shotgun.live/fr/events/monochromi-cera-khin-botl-night-owl-dsprnc-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -1692,12 +1810,13 @@
     "Acid Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-29-5-f039f933.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-29",
@@ -1707,7 +1826,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "price": null,
    "source": "Shotgun",
    "art": "affiches/2027-01-29-6-c30308ea.jpg",
@@ -1732,7 +1851,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-29-11-52017475.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1757,7 +1876,7 @@
    "date": "2027-01-30",
    "club": 5,
    "title": "XLR · TH;EN",
-   "info": "23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda du Petit Salon. Vérifier le palier restant.",
+   "info": "23 h 30 – 6 h 30 · 15,99 € avant 0 h 30, puis 18,99 €.",
    "url": "https://shotgun.live/fr/events/then-greggio-tome-evy-joy-and-more",
    "source": "Shotgun",
    "ig": "",
@@ -1769,12 +1888,13 @@
     "Hard Bounce"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-30-5-f9dbdc66.jpg",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-30",
@@ -1786,7 +1906,7 @@
     "Trance"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "price": 11,
    "source": "Shotgun",
    "art": "affiches/2027-01-30-6-4fc17945.jpg",
@@ -1810,7 +1930,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-01-30-11-27a25101.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1827,7 +1947,7 @@
     "Électro"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "price": 0,
    "source": "Shotgun",
    "art": "affiches/2027-01-31-6-d6057ac9.jpg",
@@ -1850,7 +1970,7 @@
    "url": "https://shotgun.live/fr/events/this-is-rave-y2k-edition-dj-salle-defaite-bst-and-more",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-02-05-5-3349e56f.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1868,7 +1988,7 @@
    "url": "https://shotgun.live/fr/events/2359-vendex-coil-kickheart-meya",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-02-06-5-e7a7e637.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1886,7 +2006,7 @@
    "url": "https://shotgun.live/fr/events/this-is-hit-machine-no2t-vyktor-nova-and-more-4",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-02-13-5-3654b5c4.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1905,7 +2025,7 @@
    "source": "Shotgun",
    "status": "club",
    "sold": true,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "art": "affiches/2027-03-26-5-b260882d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1922,8 +2042,11 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2027-01-02_12",
-   "2027-01-07_2"
+   "2026-12-29_20",
+   "2026-12-30_20",
+   "2027-01-01_20",
+   "2027-01-02_20",
+   "2027-01-03_20"
   ]
  }
 }

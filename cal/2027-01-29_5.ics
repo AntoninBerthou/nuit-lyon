@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-29_5@nuit.local
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Le Petit Salon · Monochromi #22 · Cera Khin
 LOCATION:3 rue Cronstadt\, Lyon 7
-DESCRIPTION:23 h 30 – 6 h 30 · Prix de départ indiqué sur l’agenda
-  du Petit Salon. Vérifier le palier restant. https://shotgun.live/fr/ev
- ents/monochromi-cera-khin-botl-night-owl-dsprnc-and-more
+DESCRIPTION:23 h 30 – 6 h 30 · 14\,99 € avant 0 h 30\, puis 18\,99 
+ €. https://shotgun.live/fr/events/monochromi-cera-khin-botl-night-owl-
+ dsprnc-and-more
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY
