@@ -13,10 +13,17 @@
    "adresse": "73 rue du Bourbonnais, Lyon 9",
    "lat": 45.774,
    "lon": 4.797
+  },
+  {
+   "id": 25,
+   "nom": "Barrio Club",
+   "adresse": "13 bis place Jules Ferry, Lyon 6",
+   "lat": 45.7671,
+   "lon": 4.8598
   }
  ],
- "version": 1798560289,
- "published": "2026-12-29T16:04:49+00:00",
+ "version": 1798560464,
+ "published": "2026-12-29T16:07:44+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -491,6 +498,27 @@
    ]
   },
   {
+   "club": 25,
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-29",
+   "date": "2026-12-31",
+   "title": "New Year’s Eve",
+   "info": "22 h – 5 h · Khrys Ka · Ambiance latino et reggaeton.",
+   "tags": [
+    "Latino",
+    "Reggaeton"
+   ],
+   "price": 22,
+   "url": "https://shotgun.live/fr/events/new-year-s-eve-at-barrio-31-12",
+   "art": "affiches/2026-12-31-25-2ed9aa5e.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-29"
+  },
+  {
    "date": "2027-01-01",
    "club": 1,
    "title": "Bello & Dallas · Showcase",
@@ -932,6 +960,27 @@
    "status": "club",
    "checked": "2026-12-29",
    "art": "affiches/2027-01-02-23-69890d2b.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-29"
+  },
+  {
+   "club": 25,
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-29",
+   "date": "2027-01-02",
+   "title": "Noche Latina",
+   "info": "23 h – 5 h · Khrys Ka · Entrée gratuite avec billet Shotgun.",
+   "tags": [
+    "Latino",
+    "Reggaeton"
+   ],
+   "price": 0,
+   "url": "https://shotgun.live/fr/events/noche-latina-02-01",
+   "art": "affiches/2027-01-02-25-feeb1265.jpg",
    "dim": [
     1200,
     675
@@ -2085,8 +2134,8 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2026-12-30_23",
-   "2027-01-02_23"
+   "2026-12-31_25",
+   "2027-01-02_25"
   ]
  }
 }

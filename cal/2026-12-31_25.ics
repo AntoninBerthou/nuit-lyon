@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-31_25@nuit.local
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Barrio Club · New Year’s Eve
+LOCATION:13 bis place Jules Ferry\, Lyon 6
+DESCRIPTION:22 h – 5 h · Khrys Ka · Ambiance latino et reggaeton. htt
+ ps://shotgun.live/fr/events/new-year-s-eve-at-barrio-31-12
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR
