@@ -22,8 +22,8 @@
    "lon": 4.8598
   }
  ],
- "version": 1798560464,
- "published": "2026-12-29T16:07:44+00:00",
+ "version": 1798578993,
+ "published": "2026-12-29T21:16:33+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -400,7 +400,7 @@
    "date": "2026-12-31",
    "club": 20,
    "title": "Nouvel An latino",
-   "info": "Accès à partir de 21 h avec le billet à 10 € · Vieux Lyon. Instagram annonce aussi une entrée gratuite avant 18 h. Show de saxophone. Il ne reste que quelques places, d’après La Feria.",
+   "info": "Accès à partir de 21 h · Vieux Lyon. Billets en ligne à 10 € épuisés sur Yurplan. Instagram annonce aussi une entrée gratuite avant 18 h. Show de saxophone.",
    "url": "https://yp.events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feria-Lyon",
    "source": "Yurplan",
    "ig": "https://www.instagram.com/laferialyon/reel/DhTmTtQxI0B/",
@@ -415,17 +415,18 @@
    "dim": [
     1200,
     674
-   ]
+   ],
+   "sold": true
   },
   {
    "date": "2026-12-31",
    "club": 21,
    "title": "The Grand Finale",
-   "info": "Clément Chapelle · Minuit – 4 h · 20 € annoncés avec vestiaire et consommation. Meeps affiche 20,55 €.",
-   "url": "https://joinmeeps.com/fr/event/the-grand-finale-by-selcius-f4xg61w9",
-   "source": "Meeps",
+   "info": "Minuit – 4 h · Clément Chapelle · Billet à 20 € avec vestiaire et une consommation.",
+   "url": "https://shotgun.live/fr/events/the-grand-final-by-selcius",
+   "source": "Shotgun",
    "ig": "",
-   "price": 20.55,
+   "price": 20,
    "tags": [
     "House",
     "Électro"
@@ -436,7 +437,8 @@
    "dim": [
     1200,
     534
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "club": 22,
@@ -702,11 +704,11 @@
    "date": "2027-01-02",
    "club": 2,
    "title": "Fucking New Year",
-   "info": "23 h 30 – 6 h · Crux · Les 50 invitations réservées aux abonnés sont épuisées. Paliers à 9,99 €, 11,99 € et 13,99 €.",
+   "info": "23 h 30 – 6 h · Crux · Les 50 invitations réservées aux abonnés et le palier à 9,99 € sont épuisés. Paliers à 11,99 € et 13,99 €.",
    "url": "https://shotgun.live/fr/events/fucking-new-year-samedi-2-janvier-azar-club",
    "source": "Shotgun",
    "ig": "",
-   "price": 9.99,
+   "price": 11.99,
    "tags": [],
    "status": "club",
    "checked": "2026-12-29",
@@ -714,7 +716,8 @@
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-02",
