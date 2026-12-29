@@ -15,8 +15,8 @@
    "lon": 4.797
   }
  ],
- "version": 1798539588,
- "published": "2026-12-29T10:19:48+00:00",
+ "version": 1798560289,
+ "published": "2026-12-29T16:04:49+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -83,6 +83,27 @@
     1200,
     662
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "club": 23,
+   "title": "Six Education",
+   "info": "23 h – 4 h · Dim Atkinson · Paliers à 10,99 €, 12,99 € puis 15,99 €, places limitées. Pièce d’identité et tenue correcte exigées.",
+   "tags": [
+    "House",
+    "Commercial"
+   ],
+   "price": 10.99,
+   "url": "https://shotgun.live/fr/events/30-12-six-education-only-at-six-brotteaux-lyon",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2026-12-30-23-e15c6193.jpg",
+   "dim": [
+    1200,
+    600
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2026-12-31",
@@ -894,6 +915,28 @@
     1200,
     674
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "club": 23,
+   "title": "Saturday Night",
+   "info": "23 h – 5 h · La Marianne · Réservé aux plus de 20 ans.",
+   "tags": [
+    "Généraliste",
+    "Rap",
+    "House"
+   ],
+   "price": 12.99,
+   "url": "https://shotgun.live/fr/events/saturday-night-02-01",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-29",
+   "art": "affiches/2027-01-02-23-69890d2b.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-29"
   },
   {
    "date": "2027-01-03",
@@ -2042,11 +2085,8 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2026-12-29_20",
-   "2026-12-30_20",
-   "2027-01-01_20",
-   "2027-01-02_20",
-   "2027-01-03_20"
+   "2026-12-30_23",
+   "2027-01-02_23"
   ]
  }
 }

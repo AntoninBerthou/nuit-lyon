@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2026-12-30_23@nuit.local
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Six Club · Six Education
+LOCATION:13 place Jules Ferry\, Lyon 6
+DESCRIPTION:23 h – 4 h · Dim Atkinson · Paliers à 10\,99 €\, 12\,9
+ 9 € puis 15\,99 €\, places limitées. Pièce d’identité et tenue 
+ correcte exigées. https://shotgun.live/fr/events/30-12-six-education-on
+ ly-at-six-brotteaux-lyon
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR
