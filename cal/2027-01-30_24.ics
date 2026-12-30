@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-30_24@nuit.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Wood Club · Carnaval de Lyon 2027
+LOCATION:73 rue du Bourbonnais\, Lyon 9
+DESCRIPTION:Showcase Lejuh annoncé sur le week-end\, 12 DJ. Paliers à 2
+ 0 €\, 25 € et 30 €. Pass deux soirs dès 28 €\, avec L’Avenue 
+ 45 le vendredi. Horaire non précisé. https://www.bizouk.com/events/det
+ ails/carnaval-de-lyon-2k27-ven-29-jan-sam-30/136252
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR
