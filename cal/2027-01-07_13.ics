@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-07_13@nuit.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Tank · Techno Tank · Coil\, Mido & Asley
+LOCATION:45 rue de Gerland\, Lyon 7
+DESCRIPTION:22 h – 4 h · Coil\, Mido\, Asley · Billet à 6\,99 €. V
+ ente aussi sur place. https://shotgun.live/fr/events/technotank-64
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

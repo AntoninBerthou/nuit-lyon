@@ -22,8 +22,8 @@
    "lon": 4.8598
   }
  ],
- "version": 1798625883,
- "published": "2026-12-30T10:18:03+00:00",
+ "version": 1798659153,
+ "published": "2026-12-30T19:32:33+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -401,7 +401,7 @@
    "date": "2026-12-31",
    "club": 20,
    "title": "Nouvel An latino",
-   "info": "Accès à partir de 21 h · Vieux Lyon. Billets de nouveau en vente à 10 € sur Yurplan. Accès restauration avant 21 h à 12 €. Instagram annonce aussi une entrée gratuite avant 18 h. Show de saxophone.",
+   "info": "Accès à partir de 21 h · Vieux Lyon. Billets à 10 € et accès restauration à 12 € épuisés sur Yurplan. Instagram annonce aussi une entrée gratuite avant 18 h. Show de saxophone.",
    "url": "https://yp.events/6bc9790e-6778-46a9-9861-5bb86e35d4c0/Nouvel-an-latino-a-La-Feria-Lyon",
    "source": "Yurplan",
    "ig": "https://www.instagram.com/laferialyon/reel/DhTmTtQxI0B/",
@@ -417,7 +417,7 @@
     1200,
     674
    ],
-   "sold": false
+   "sold": true
   },
   {
    "date": "2026-12-31",
@@ -445,8 +445,8 @@
    "club": 22,
    "date": "2026-12-31",
    "title": "Le Nouvel An · Réveillon 2027",
-   "price": 28,
-   "info": "22 h – 5 h 30 · DJ DRK · Préventes à 20, 22 et 25 € épuisées. Dernier palier à 28 €.",
+   "price": 30,
+   "info": "22 h – 5 h 30 · DJ DRK · Préventes à 20, 22, 25 et 28 € épuisées. Palier en vente à 30 €.",
    "tags": [
     "Rap",
     "Commercial"
@@ -459,7 +459,8 @@
    "dim": [
     1200,
     674
-   ]
+   ],
+   "changed": "2026-12-30"
   },
   {
    "date": "2026-12-31",
@@ -1041,14 +1042,14 @@
    "date": "2027-01-07",
    "club": 2,
    "title": "La Fashion",
-   "info": "23 h 30 – 5 h · Clément Chapelle · Tenue stylée conseillée. Paliers à 6 € et 8 €. Derniers paliers en vente le 30 décembre.",
+   "info": "23 h 30 – 5 h · Clément Chapelle · Tenue stylée conseillée. Palier à 6 € épuisé. Billet à 8 €.",
    "tags": [
     "Rap",
     "Rap US",
     "R&B",
     "Commercial"
    ],
-   "price": 6,
+   "price": 8,
    "url": "https://shotgun.live/fr/events/la-fashion",
    "source": "Shotgun",
    "ig": "https://www.instagram.com/fashion.lyonn/p/DhdTurIgkCv/",
@@ -1059,7 +1060,7 @@
     1200,
     675
    ],
-   "changed": "2026-12-28"
+   "changed": "2026-12-30"
   },
   {
    "date": "2027-01-07",
@@ -1085,6 +1086,30 @@
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-07",
+   "club": 13,
+   "title": "Techno Tank · Coil, Mido & Asley",
+   "info": "22 h – 4 h · Coil, Mido, Asley · Billet à 6,99 €. Vente aussi sur place.",
+   "tags": [
+    "Techno",
+    "Hard Techno",
+    "Hard Bounce",
+    "Hard Trance",
+    "Industrial"
+   ],
+   "price": 6.99,
+   "url": "https://shotgun.live/fr/events/technotank-64",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-30",
+   "art": "affiches/2027-01-07-13-a3dfc70c.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-30"
   },
   {
    "date": "2027-01-08",
@@ -1220,6 +1245,32 @@
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-08",
+   "club": 13,
+   "title": "Tank You For The 10K",
+   "info": "23 h – 4 h · Mendi, MC Mada · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon 7,99 € avant 1 h, puis 9,99 €. Un shot offert avec une trace de rouge à lèvres sur la joue. Tenue correcte exigée.",
+   "tags": [
+    "Shatta",
+    "Bouyon",
+    "Dancehall",
+    "Rap US",
+    "Hip Hop",
+    "Afrobeat"
+   ],
+   "price": 2.49,
+   "url": "https://shotgun.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-au-tank-74",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-30",
+   "ig": "https://www.instagram.com/tank_east_lyon/p/DhlMWN8BOQR/",
+   "art": "affiches/2027-01-08-13-47494309.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-30"
   },
   {
    "date": "2027-01-08",
@@ -1639,11 +1690,11 @@
   {
    "date": "2027-01-17",
    "club": 6,
-   "title": "Ignez",
+   "title": "Ignez, Justine Perry & Soām",
    "info": "18 h – minuit · Sur place avant 19 h, selon les places restantes. Aucune gratuité si complet en prévente. Billet payant à 17 €.",
    "url": "https://shotgun.live/fr/events/s-society-17-janvier",
    "source": "Shotgun",
-   "ig": "",
+   "ig": "https://www.instagram.com/lesucrelyon/p/Dhi5sTQoyQ0/",
    "price": 0,
    "tags": [
     "Techno"
@@ -1655,7 +1706,8 @@
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2026-12-30"
   },
   {
    "date": "2027-01-22",
@@ -1842,6 +1894,24 @@
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-23",
+   "club": 14,
+   "title": "Lab’elles x Lyon Tape du Pied",
+   "info": "21 h – 4 h · Arey, Tawa Girl, Delphine Lafrange · Sons deep, groovy, mentaux et raw. Prévente à 5,99 €, frais compris.",
+   "tags": [],
+   "price": 5.99,
+   "url": "https://shotgun.live/fr/events/lab-elles-x-lyon-tape-du-pied",
+   "source": "Shotgun",
+   "status": "club",
+   "checked": "2026-12-30",
+   "art": "affiches/2027-01-23-14-926f213a.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2026-12-30"
   },
   {
    "date": "2027-01-24",
@@ -2185,8 +2255,9 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2027-01-29_15",
-   "2027-01-30_24"
+   "2027-01-07_13",
+   "2027-01-08_13",
+   "2027-01-23_14"
   ]
  }
 }

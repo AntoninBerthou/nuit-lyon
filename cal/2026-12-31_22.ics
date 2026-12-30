@@ -8,10 +8,10 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Le Plouf · Le Nouvel An · Réveillon 2027
 LOCATION:21 quai Victor Augagneur\, Lyon 3
-DESCRIPTION:22 h – 5 h 30 · DJ DRK · Préventes à 20\, 22 et 25 € 
- épuisées. Dernier palier à 28 €. https://yp.events/059149d4-fbca-47
- 29-b548-e238da866fa4/LE-NOUVEL-AN-Jeudi-31-Decembre-Reveillon-2027/ticke
- ting
+DESCRIPTION:22 h – 5 h 30 · DJ DRK · Préventes à 20\, 22\, 25 et 28
+  € épuisées. Palier en vente à 30 €. https://yp.events/059149d4-f
+ bca-4729-b548-e238da866fa4/LE-NOUVEL-AN-Jeudi-31-Decembre-Reveillon-2027
+ /ticketing
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-08_13@nuit.local
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Tank · Tank You For The 10K
+LOCATION:45 rue de Gerland\, Lyon 7
+DESCRIPTION:23 h – 4 h · Mendi\, MC Mada · Avant minuit pour les fill
+ es sur Shotgun\, 2 € annoncés mais 2\,49 € affichés au paiement. S
+ inon 7\,99 € avant 1 h\, puis 9\,99 €. Un shot offert avec une trace
+  de rouge à lèvres sur la joue. Tenue correcte exigée. https://shotgu
+ n.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-au-tank-74
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR
