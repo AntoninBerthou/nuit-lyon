@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-16_12@nuit.local
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Arène Club · We Love Karnaval 2027
+LOCATION:11 rue des Trois-Maries\, Lyon 5
+DESCRIPTION:23 h 30 – 6 h 30 · DJ T-Xyaa\, DJ Lucss · Tenue colorée 
+ conseillée. Billet à 10\,99 €\, puis 15\,99 € et 20\,99 €. https
+ ://shotgun.live/fr/events/we-karnaval-2027
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-02_12@nuit.local
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Arène Club · Ady Boy Birthday
 LOCATION:11 rue des Trois-Maries\, Lyon 5
 DESCRIPTION:23 h 30 – 6 h 30 · DJ Boxxi\, DJ Kopp\, DJ Lucss\, MC Davi
- s Mill · Live. 30 entrées gratuites avant 1 h pour les abonnés Shotgu
- n. Sinon 5 €\, puis 8 € et 12 €. https://shotgun.live/fr/events/fu
- ll-commercial-sound-5
+ s Mill · Live. Les 30 entrées gratuites sont épuisées. Billet à 5 
+ €\, puis 8 € et 12 €. https://shotgun.live/fr/events/full-commerci
+ al-sound-5
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

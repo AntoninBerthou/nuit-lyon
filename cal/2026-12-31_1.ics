@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2026-12-31_1@nuit.local
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Drungly · Nouvel An 2027
 LOCATION:517 route Nationale\, Pusignan
-DESCRIPTION:22 h 30 – 5 h · Fast Pass sans consommation. 20\,59 € av
- ant 23 h 45\, 25\,59 € après. https://ypl.me/TQi
+DESCRIPTION:22 h 30 – 5 h · Fast Pass sans consommation. Seul le bille
+ t à 25\,59 € reste affiché en ligne. https://ypl.me/TQi
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

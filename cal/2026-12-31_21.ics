@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2026-12-31_21@nuit.local
-DTSTAMP:20261230T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Selcius · The Grand Finale
 LOCATION:43 quai Rambaud\, Lyon 2
-DESCRIPTION:Minuit – 4 h · Clément Chapelle · Billet à 20 € avec 
- vestiaire et une consommation. https://shotgun.live/fr/events/the-grand-
- final-by-selcius
+DESCRIPTION:Minuit – 4 h · Clément Chapelle · Billet à 20 € épui
+ sé. Derniers billets à 25 €\, avec vestiaire et une consommation. ht
+ tps://shotgun.live/fr/events/the-grand-final-by-selcius
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY
