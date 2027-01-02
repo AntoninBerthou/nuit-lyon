@@ -3,16 +3,17 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-02_13@nuit.local
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Tank · Shatank · New Year Edition
 LOCATION:45 rue de Gerland\, Lyon 7
 DESCRIPTION:23 h – 4 h · Mike Sign\, MC Mada · Avant minuit pour les 
  filles sur Shotgun\, 2 € annoncés mais 2\,49 € affichés au paiemen
- t. Sinon dès 7\,99 €. Un shot offert si tu viens en violet. Billets a
- ussi sur place. https://shotgun.live/fr/events/grosse-soiree-100-shatta-
- rap-us-afro-au-tank-73
+ t. Sinon 12\,99 €\, les paliers à 7\,99 € et 9\,99 € sont épuis
+ és. Un shot offert si tu viens en violet. 50 places annoncées sur plac
+ e. https://shotgun.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-a
+ u-tank-73
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

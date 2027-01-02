@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-02_23@nuit.local
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Six Club · Saturday Night
 LOCATION:13 place Jules Ferry\, Lyon 6
 DESCRIPTION:23 h – 5 h · La Marianne · Réservé aux plus de 20 ans. 
- https://shotgun.live/fr/events/saturday-night-02-01
+ Palier à 12\,99 € épuisé\, billet à 15\,99 €. https://shotgun.li
+ ve/fr/events/saturday-night-02-01
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

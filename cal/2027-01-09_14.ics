@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-09_14@nuit.local
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Le 110.club · Deep Zone · Passion Caisson
+LOCATION:110 quai de Pierre-Scize\, Lyon 5
+DESCRIPTION:19 h – 1 h · HTKV\, Funzy\, Léon · Entrée gratuite\, ca
+ pacité limitée. Le billet Shotgun est un coupe-file et ne garantit pas
+  l’accès. Dons possibles sur place. https://shotgun.live/fr/events/de
+ ep-zone-htkv-funzy-leon
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

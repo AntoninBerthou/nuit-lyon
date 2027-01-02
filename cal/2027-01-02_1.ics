@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-02_1@nuit.local
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Drungly · Babad Résolutions
 LOCATION:517 route Nationale\, Pusignan
 DESCRIPTION:22 h 30 – 5 h · Fast Pass avec une consommation. Paliers 
- à 12\,59 €\, 14\,59 € et 16\,59 €. Instagram annonce 14 € avec 
- une consommation. Entrée susceptible d’être refusée après 3 h. htt
- ps://ypl.me/UfG
+ à 12\,59 € et 14\,59 € épuisés\, billet à 16\,59 €. Instagram 
+ annonce 14 € avec une consommation. Entrée susceptible d’être refu
+ sée après 3 h. https://ypl.me/UfG
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

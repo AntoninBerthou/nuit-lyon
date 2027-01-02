@@ -22,8 +22,8 @@
    "lon": 4.8598
   }
  ],
- "version": 1798713406,
- "published": "2026-12-31T10:36:46+00:00",
+ "version": 1798907057,
+ "published": "2027-01-02T16:24:17+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -685,11 +685,11 @@
    "date": "2027-01-02",
    "club": 1,
    "title": "Babad Résolutions",
-   "info": "22 h 30 – 5 h · Fast Pass avec une consommation. Paliers à 12,59 €, 14,59 € et 16,59 €. Instagram annonce 14 € avec une consommation. Entrée susceptible d’être refusée après 3 h.",
+   "info": "22 h 30 – 5 h · Fast Pass avec une consommation. Paliers à 12,59 € et 14,59 € épuisés, billet à 16,59 €. Instagram annonce 14 € avec une consommation. Entrée susceptible d’être refusée après 3 h.",
    "url": "https://ypl.me/UfG",
    "source": "Yurplan",
    "ig": "https://www.instagram.com/drungly_officiel/p/DhdAgSShFlL/",
-   "price": 12.59,
+   "price": 16.59,
    "tags": [
     "Généraliste",
     "Rap FR",
@@ -697,46 +697,49 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-1-43e4326c.jpg",
    "dim": [
     1200,
     674
-   ]
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-02",
    "club": 2,
    "title": "Fucking New Year",
-   "info": "23 h 30 – 6 h · Crux · Les 50 invitations réservées aux abonnés et le palier à 9,99 € sont épuisés. Paliers à 11,99 € et 13,99 €.",
+   "info": "23 h 30 – 6 h · Crux · Musique commerciale, open format. Dernier palier à 13,99 €, les autres sont épuisés.",
    "url": "https://shotgun.live/fr/events/fucking-new-year-samedi-2-janvier-azar-club",
    "source": "Shotgun",
-   "ig": "https://www.instagram.com/reel/Dha8XAiSCQD/",
-   "price": 11.99,
-   "tags": [],
+   "ig": "https://www.instagram.com/lafucking.lyon/p/DhspwWjSHqb/",
+   "price": 13.99,
+   "tags": [
+    "Commercial"
+   ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-2-f648a096.jpg",
    "dim": [
     1200,
     675
    ],
-   "changed": "2026-12-30"
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-02",
    "club": 3,
    "title": "DJ Leska",
-   "info": "DJ Leska en invité · Entrée à partir de 15 € avec une consommation. Horaire non indiqué. Pièce d’identité exigée.",
+   "info": "Dès 23 h selon Noxway · DJ Leska en invité · Entrée à partir de 15 € avec une consommation. Pièce d’identité exigée.",
    "tags": [],
    "price": 15,
    "url": "https://www.instagram.com/loft_club_lyon_/p/DhclnEcJzZl/",
    "source": "Instagram",
    "status": "club",
    "ig": "https://www.instagram.com/loft_club_lyon_/p/DhclnEcJzZl/",
-   "checked": "2026-12-28",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-3-1af396d4.jpg",
-   "changed": "2026-12-28",
+   "changed": "2027-01-02",
    "dim": [
     960,
     1200
@@ -756,7 +759,7 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-5-19e55457.jpg",
    "dim": [
     1200,
@@ -780,7 +783,7 @@
     "Braindance"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-6-81a7eb17.jpg",
    "dim": [
     1200,
@@ -791,23 +794,23 @@
    "date": "2027-01-02",
    "club": 8,
    "title": "New Sound 2027",
-   "info": "23 h 30 – 5 h 45 · 9 € avant 1 h, supplément possible de 6 € en retard. Autres paliers affichés à 12 € et 15 €.",
+   "info": "23 h 30 – 5 h 45 · Palier à 9 € épuisé. Billet à 12 €, puis 15 €.",
    "url": "https://shotgun.live/fr/events/newsound2027",
    "source": "Shotgun",
    "ig": "",
-   "price": 9,
+   "price": 12,
    "tags": [
     "Hard Techno",
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-8-26d45398.jpg",
    "dim": [
     1200,
     675
    ],
-   "changed": "2026-12-30"
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-02",
@@ -827,7 +830,7 @@
     "R&B"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "free": "Gratuit avant 23 h 30",
    "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/A._Cover_-_2janv_1_nx1fpd.mov",
    "art": "affiches/2027-01-02-11-6c67e938.jpg",
@@ -841,31 +844,32 @@
    "date": "2027-01-02",
    "club": 12,
    "title": "Ady Boy Birthday",
-   "info": "23 h 30 – 6 h 30 · DJ Boxxi, DJ Kopp, DJ Lucss, MC Davis Mill · Live. Les 30 entrées gratuites sont épuisées. Billet à 5 €, puis 8 € et 12 €.",
+   "info": "23 h 30 – 6 h 30 · DJ Boxxi, DJ Kopp, DJ Lucss, MC Davis Mill · Live. 30 entrées gratuites avant 1 h pour les abonnés Shotgun, de nouveau disponibles. Sinon 5 €, puis 8 € et 12 €.",
    "tags": [
     "Afrobeat",
     "Afro",
     "Bouyon",
     "Shatta"
    ],
-   "price": 5,
+   "price": 0,
    "offer": "",
    "url": "https://shotgun.live/fr/events/full-commercial-sound-5",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-12-4922c78d.jpg",
    "dim": [
     1200,
     675
    ],
-   "changed": "2026-12-31"
+   "changed": "2027-01-02",
+   "free": "Gratuit avant 1 h"
   },
   {
    "date": "2027-01-02",
    "club": 13,
    "title": "Shatank · New Year Edition",
-   "info": "23 h – 4 h · Mike Sign, MC Mada · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon dès 7,99 €. Un shot offert si tu viens en violet. Billets aussi sur place.",
+   "info": "23 h – 4 h · Mike Sign, MC Mada · Avant minuit pour les filles sur Shotgun, 2 € annoncés mais 2,49 € affichés au paiement. Sinon 12,99 €, les paliers à 7,99 € et 9,99 € sont épuisés. Un shot offert si tu viens en violet. 50 places annoncées sur place.",
    "url": "https://shotgun.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-au-tank-73",
    "source": "Shotgun",
    "ig": "https://www.instagram.com/tank_east_lyon/p/Dhat-3_A1Gs/",
@@ -880,9 +884,9 @@
     "Rap"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-13-de95b30a.jpg",
-   "changed": "2026-12-28",
+   "changed": "2027-01-02",
    "dim": [
     1200,
     675
@@ -902,7 +906,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-14-6d8fc255.jpg",
    "offer": "Prix libre",
    "dim": [
@@ -936,49 +940,50 @@
    "club": 22,
    "date": "2027-01-02",
    "title": "Maman, j’ai (encore) raté le Nouvel An",
-   "price": 10,
-   "info": "22 h – 5 h 30 · DJ DRK · Une consommation incluse. Palier à 8 € épuisé. 50 billets à 10 €, puis 12 €.",
+   "price": 12,
+   "info": "22 h – 5 h 30 · DJ DRK · Une consommation incluse. Paliers à 8 € et 10 € épuisés. Billet à 12 €.",
    "tags": [
     "Rap",
     "Commercial"
    ],
    "source": "Yurplan",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "url": "https://yp.events/8409ee5c-28e0-46aa-94ba-7c00264e5e10/MAMAN-J-AI-ENCORE-RATE-LE-NOUVEL-AN-Samedi-2-Janvier/ticketing",
    "art": "affiches/2027-01-02-22-794f3523.jpg",
    "dim": [
     1200,
     674
-   ]
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-02",
    "club": 23,
    "title": "Saturday Night",
-   "info": "23 h – 5 h · La Marianne · Réservé aux plus de 20 ans.",
+   "info": "23 h – 5 h · La Marianne · Réservé aux plus de 20 ans. Palier à 12,99 € épuisé, billet à 15,99 €.",
    "tags": [
     "Généraliste",
     "Rap",
     "House"
    ],
-   "price": 12.99,
+   "price": 15.99,
    "url": "https://shotgun.live/fr/events/saturday-night-02-01",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-02-23-69890d2b.jpg",
    "dim": [
     1200,
     675
    ],
-   "changed": "2026-12-29"
+   "changed": "2027-01-02"
   },
   {
    "club": 25,
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "date": "2027-01-02",
    "title": "Noche Latina",
    "info": "23 h – 5 h · Khrys Ka · Entrée gratuite avec billet Shotgun.",
@@ -1010,7 +1015,7 @@
     "Bounce"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-03-6-5da5da94.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1041,6 +1046,52 @@
    "changed": "2026-12-29"
   },
   {
+   "date": "2027-01-06",
+   "club": 22,
+   "checked": "2027-01-02",
+   "title": "La Boom !",
+   "info": "23 h – 5 h · Bonbons offerts, bracelets de couleur. 50 billets à 4 €, puis 50 à 6 €, puis 8 € et 10 €.",
+   "tags": [
+    "Commercial",
+    "Pop",
+    "Rap FR",
+    "Rap US",
+    "Shatta"
+   ],
+   "price": 4,
+   "url": "https://yp.events/4da684ea-49cf-4d3e-986d-758976319690/LA-BOOM-Mercredi-6-Janvier/ticketing",
+   "source": "Yurplan",
+   "status": "club",
+   "ig": "https://www.instagram.com/leplouf_lyon/p/DhqSe72iJhq/",
+   "art": "affiches/2027-01-06-22-a1382e0f.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2027-01-02"
+  },
+  {
+   "date": "2027-01-06",
+   "club": 23,
+   "checked": "2027-01-02",
+   "title": "Six Education",
+   "info": "23 h – 4 h · Dim Atkinson · Paliers à 10,99 €, 12,99 € puis 15,99 €, places limitées. Pièce d’identité et tenue correcte exigées.",
+   "tags": [
+    "House",
+    "Commercial"
+   ],
+   "price": 10.99,
+   "url": "https://shotgun.live/fr/events/06-01-six-education-only-at-six-brotteaux-lyon",
+   "source": "Shotgun",
+   "status": "club",
+   "art": "affiches/2027-01-06-23-e15c6193.jpg",
+   "dim": [
+    1200,
+    600
+   ],
+   "changed": "2027-01-02"
+  },
+  {
    "date": "2027-01-07",
    "club": 2,
    "title": "La Fashion",
@@ -1056,7 +1107,7 @@
    "source": "Shotgun",
    "ig": "https://www.instagram.com/fashion.lyonn/p/DhdTurIgkCv/",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-07-2-23f106a0.jpg",
    "dim": [
     1200,
@@ -1081,7 +1132,7 @@
     "Dance"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-07-3-196fb26c.jpg",
    "free": "Gratuit avant 00 h 30",
    "dim": [
@@ -1105,13 +1156,35 @@
    "url": "https://shotgun.live/fr/events/technotank-64",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-07-13-a3dfc70c.jpg",
    "dim": [
     1200,
     675
    ],
    "changed": "2026-12-30"
+  },
+  {
+   "date": "2027-01-07",
+   "club": 14,
+   "checked": "2027-01-02",
+   "title": "Deep to Techno #4",
+   "info": "19 h – 1 h · Ton’S aka Tonio · Prix libre indiqué sur Shotgun.",
+   "tags": [
+    "Électro",
+    "Techno"
+   ],
+   "price": null,
+   "offer": "Prix libre",
+   "url": "https://shotgun.live/fr/events/deep-to-techno-4",
+   "source": "Shotgun",
+   "status": "club",
+   "art": "affiches/2027-01-07-14-e4bb0b8d.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-08",
@@ -1129,7 +1202,7 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-08-1-92aca9b0.jpg",
    "free": "Gratuit avant minuit",
    "changed": "2026-12-28",
@@ -1151,7 +1224,7 @@
    "url": "https://shotgun.live/fr/events/love-generation-vendredi-8-janvier-azar-club",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-08-2-5d494af7.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1178,7 +1251,7 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-08-5-631f1112.jpg",
    "dim": [
     1200,
@@ -1196,7 +1269,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "price": 12,
    "source": "Shotgun",
    "art": "affiches/2027-01-08-6-1fc42dd3.jpg",
@@ -1222,7 +1295,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-08-11-3fba113d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1240,7 +1313,7 @@
    "url": "https://shotgun.live/fr/events/bonne-annee-2000-bringue",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-08-12-b042901d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1265,7 +1338,7 @@
    "url": "https://shotgun.live/fr/events/grosse-soiree-100-shatta-rap-us-afro-au-tank-74",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "ig": "https://www.instagram.com/tank_east_lyon/p/DhlMWN8BOQR/",
    "art": "affiches/2027-01-08-13-47494309.jpg",
    "dim": [
@@ -1277,19 +1350,25 @@
   {
    "date": "2027-01-08",
    "club": 23,
-   "title": "Kyros",
-   "info": "Retour annoncé par l’organisateur sur Instagram. Horaire, prix et billetterie à confirmer.",
+   "title": "Kyros · Act IX",
+   "info": "23 h 30 – 5 h · Enzo, La Marianne · Soirée grecque. Offre duo à 10 € : une entrée achetée, une offerte. Les 15 billets gratuits sont épuisés. Réservé aux plus de 20 ans.",
    "tags": [
-    "Rap US",
+    "Hip Hop",
+    "Rap",
     "House"
    ],
-   "price": null,
-   "url": "https://www.instagram.com/kyros.lyon/reel/DhYKF09SDAg/",
-   "source": "Instagram",
-   "status": "relay",
-   "ig": "https://www.instagram.com/kyros.lyon/reel/DhYKF09SDAg/",
-   "checked": "2026-12-28",
-   "changed": "2026-12-28"
+   "price": 10,
+   "url": "https://shotgun.live/fr/events/kyros-act-ix",
+   "source": "Shotgun",
+   "status": "club",
+   "ig": "https://www.instagram.com/kyros.lyon/reel/DhqSibtyVta/",
+   "checked": "2027-01-02",
+   "changed": "2027-01-02",
+   "art": "affiches/2027-01-08-23-a60c49fb.jpg",
+   "dim": [
+    1200,
+    675
+   ]
   },
   {
    "date": "2027-01-09",
@@ -1307,7 +1386,7 @@
     "Commercial"
    ],
    "status": "club",
-   "checked": "2026-12-28",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-09-1-3f5704a6.jpg",
    "dim": [
     1200,
@@ -1327,7 +1406,7 @@
    "source": "Shotgun",
    "status": "club",
    "art": "affiches/2027-01-09-2-9f4be635.jpg",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "changed": "2026-12-28",
    "ig": "https://www.instagram.com/wildside.lyon/reel/DhdZ6pbAL6-/",
    "dim": [
@@ -1350,7 +1429,7 @@
     "Dance"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-09-5-1506fa6d.jpg",
    "dim": [
     1200,
@@ -1371,7 +1450,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-09-6-c61c9c50.jpg",
    "dim": [
     1200,
@@ -1391,13 +1470,35 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-09-11-a268a7e3.jpg",
    "changed": "2026-12-28",
    "dim": [
     1200,
     675
    ]
+  },
+  {
+   "date": "2027-01-09",
+   "club": 14,
+   "checked": "2027-01-02",
+   "title": "Deep Zone · Passion Caisson",
+   "info": "19 h – 1 h · HTKV, Funzy, Léon · Entrée gratuite, capacité limitée. Le billet Shotgun est un coupe-file et ne garantit pas l’accès. Dons possibles sur place.",
+   "tags": [
+    "House",
+    "Techno"
+   ],
+   "price": 0,
+   "free": "Entrée gratuite",
+   "url": "https://shotgun.live/fr/events/deep-zone-htkv-funzy-leon",
+   "source": "Shotgun",
+   "status": "club",
+   "art": "affiches/2027-01-09-14-5d9eea49.jpg",
+   "dim": [
+    1200,
+    675
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-10",
@@ -1412,7 +1513,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-10-6-4e76dbf8.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1430,7 +1531,7 @@
    "url": "https://shotgun.live/fr/events/mirage-lyon",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-10-12-8a3c6daf.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1479,7 +1580,7 @@
     "Années 2000"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-15-2-9e555d27.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1503,7 +1604,7 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-15-5-24f284bc.jpg",
    "dim": [
     1200,
@@ -1521,16 +1622,17 @@
     "Hyperpop"
    ],
    "status": "club",
-   "checked": "2026-12-31",
-   "price": 13,
+   "checked": "2027-01-02",
+   "price": 17,
    "source": "Shotgun",
    "art": "affiches/2027-01-15-6-2585a740.jpg",
    "url": "https://shotgun.live/events/club-15-janvier",
-   "info": "23 h – 5 h · En ligne uniquement. 13 € avant minuit hors pass Culture, 17 € après. Le site du club indique 14 / 17 €. Vérifier au paiement.",
+   "info": "23 h – 5 h · En ligne uniquement. Billets à 13 € avant minuit épuisés, plein tarif à 17 €.",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-15",
@@ -1545,7 +1647,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-15-11-c422f8b8.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1569,7 +1671,7 @@
    "url": "https://shotgun.live/fr/events/afro-dynamics",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-15-12-adf74605.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1617,7 +1719,7 @@
     "Melodic House & Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-16-5-afe3f209.jpg",
    "dim": [
     1200,
@@ -1639,7 +1741,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-16-6-d0d767b6.jpg",
    "dim": [
     1200,
@@ -1659,7 +1761,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-16-11-a739be22.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1670,7 +1772,7 @@
   {
    "date": "2027-01-16",
    "club": 12,
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "title": "We Love Karnaval 2027",
    "info": "23 h 30 – 6 h 30 · DJ T-Xyaa, DJ Lucss · Tenue colorée conseillée. Billet à 10,99 €, puis 15,99 € et 20,99 €.",
    "tags": [
@@ -1703,7 +1805,7 @@
    "source": "Shotgun",
    "status": "club",
    "offer": "Prix libre",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-16-14-2428ffb4.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1724,7 +1826,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-17-6-503ea5f0.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -1775,7 +1877,7 @@
     "Hard Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-22-5-6f3e4980.jpg",
    "dim": [
     1200,
@@ -1798,7 +1900,7 @@
     "House"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-22-6-346e31a2.jpg",
    "dim": [
     1200,
@@ -1820,7 +1922,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-22-11-30042960.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1868,7 +1970,7 @@
     "Tech House"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-23-5-8eefbb09.jpg",
    "dim": [
     1200,
@@ -1891,7 +1993,7 @@
     "UK house"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-23-6-c1f8653e.jpg",
    "dim": [
     1200,
@@ -1911,7 +2013,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-23-11-d20a3a17.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -1929,7 +2031,7 @@
    "url": "https://shotgun.live/fr/events/lab-elles-x-lyon-tape-du-pied",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-23-14-926f213a.jpg",
    "dim": [
     1200,
@@ -1951,7 +2053,7 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-24-6-bb4def79.jpg",
    "free": "Gratuit avant 19 h",
    "dim": [
@@ -2001,7 +2103,7 @@
     "Acid Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-29-5-f039f933.jpg",
    "dim": [
     1200,
@@ -2017,16 +2119,17 @@
     "Techno"
    ],
    "status": "club",
-   "checked": "2026-12-31",
-   "price": null,
+   "checked": "2027-01-02",
+   "price": 13,
    "source": "Shotgun",
    "art": "affiches/2027-01-29-6-c30308ea.jpg",
    "url": "https://shotgun.live/events/club-29-janvier",
-   "info": "23 h – 5 h · Programmation détaillée à venir.",
+   "info": "23 h – 5 h · 13 € avant minuit hors pass Culture, 17 € après, en ligne uniquement. Billets pas encore en vente. Programmation détaillée à venir.",
    "dim": [
     900,
     1200
-   ]
+   ],
+   "changed": "2027-01-02"
   },
   {
    "date": "2027-01-29",
@@ -2042,7 +2145,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-29-11-52017475.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2061,7 +2164,7 @@
    "source": "Bizouk",
    "status": "club",
    "ig": "https://www.instagram.com/p/Dhip0ewPeFL/",
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "date": "2027-01-29",
    "club": 15,
    "price": 18,
@@ -2102,7 +2205,7 @@
     "Hard Bounce"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-30-5-f9dbdc66.jpg",
    "dim": [
     1200,
@@ -2120,7 +2223,7 @@
     "Trance"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "price": 11,
    "source": "Shotgun",
    "art": "affiches/2027-01-30-6-4fc17945.jpg",
@@ -2144,7 +2247,7 @@
    "source": "Shotgun",
    "status": "club",
    "free": "Gratuit avant 23 h 30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-01-30-11-27a25101.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2163,7 +2266,7 @@
    "source": "Bizouk",
    "status": "club",
    "ig": "https://www.instagram.com/p/Dhip0ewPeFL/",
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "date": "2027-01-30",
    "club": 24,
    "price": 20,
@@ -2184,7 +2287,7 @@
     "Électro"
    ],
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "price": 0,
    "source": "Shotgun",
    "art": "affiches/2027-01-31-6-d6057ac9.jpg",
@@ -2207,7 +2310,7 @@
    "url": "https://shotgun.live/fr/events/this-is-rave-y2k-edition-dj-salle-defaite-bst-and-more",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-02-05-5-3349e56f.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2225,7 +2328,7 @@
    "url": "https://shotgun.live/fr/events/2359-vendex-coil-kickheart-meya",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-02-06-5-e7a7e637.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2243,7 +2346,7 @@
    "url": "https://shotgun.live/fr/events/this-is-hit-machine-no2t-vyktor-nova-and-more-4",
    "source": "Shotgun",
    "status": "club",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-02-13-5-3654b5c4.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2262,7 +2365,7 @@
    "source": "Shotgun",
    "status": "club",
    "sold": true,
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "art": "affiches/2027-03-26-5-b260882d.jpg",
    "changed": "2026-12-28",
    "dim": [
@@ -2279,7 +2382,10 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2027-01-16_12"
+   "2027-01-06_22",
+   "2027-01-06_23",
+   "2027-01-07_14",
+   "2027-01-09_14"
   ]
  }
 }

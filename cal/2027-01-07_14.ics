@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NUIT Lyon//FR
+BEGIN:VEVENT
+UID:2027-01-07_14@nuit.local
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Le 110.club · Deep to Techno #4
+LOCATION:110 quai de Pierre-Scize\, Lyon 5
+DESCRIPTION:19 h – 1 h · Ton’S aka Tonio · Prix libre indiqué sur 
+ Shotgun. https://shotgun.live/fr/events/deep-to-techno-4
+BEGIN:VALARM
+TRIGGER:PT18H
+ACTION:DISPLAY
+DESCRIPTION:Soirée ce soir
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-29_6@nuit.local
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Le Sucre · Club x TSSRCT
 LOCATION:50 quai Rambaud\, Lyon 2
-DESCRIPTION:23 h – 5 h · Programmation détaillée à venir. https://s
- hotgun.live/events/club-29-janvier
+DESCRIPTION:23 h – 5 h · 13 € avant minuit hors pass Culture\, 17 
+ € après\, en ligne uniquement. Billets pas encore en vente. Programma
+ tion détaillée à venir. https://shotgun.live/events/club-29-janvier
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

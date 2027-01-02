@@ -3,14 +3,15 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-08_23@nuit.local
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Six Club · Kyros
+SUMMARY:Six Club · Kyros · Act IX
 LOCATION:13 place Jules Ferry\, Lyon 6
-DESCRIPTION:Retour annoncé par l’organisateur sur Instagram. Horaire\,
-  prix et billetterie à confirmer. https://www.instagram.com/kyros.lyon/
- reel/DhYKF09SDAg/
+DESCRIPTION:23 h 30 – 5 h · Enzo\, La Marianne · Soirée grecque. Off
+ re duo à 10 € : une entrée achetée\, une offerte. Les 15 billets gr
+ atuits sont épuisés. Réservé aux plus de 20 ans. https://shotgun.liv
+ e/fr/events/kyros-act-ix
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

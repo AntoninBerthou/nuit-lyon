@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//NUIT Lyon//FR
 BEGIN:VEVENT
 UID:2027-01-02_2@nuit.local
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Azar · Fucking New Year
 LOCATION:52 quai Rambaud\, Lyon 2
-DESCRIPTION:23 h 30 – 6 h · Crux · Les 50 invitations réservées aux
-  abonnés et le palier à 9\,99 € sont épuisés. Paliers à 11\,99 
- € et 13\,99 €. https://shotgun.live/fr/events/fucking-new-year-samed
- i-2-janvier-azar-club
+DESCRIPTION:23 h 30 – 6 h · Crux · Musique commerciale\, open format.
+  Dernier palier à 13\,99 €\, les autres sont épuisés. https://shotg
+ un.live/fr/events/fucking-new-year-samedi-2-janvier-azar-club
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY
