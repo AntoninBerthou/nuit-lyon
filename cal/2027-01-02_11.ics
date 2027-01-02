@@ -8,10 +8,9 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:La Maison M · Back to 90/2000 + karaoké
 LOCATION:21 place Gabriel Rambaud\, Lyon 1
-DESCRIPTION:22 h – 4 h · Quota gratuit avant 23 h 30 pour les abonnés
-  Shotgun et newsletter ayant accepté les notifications. Sinon 10\,50 
- € avec un shot. https://shotgun.live/fr/events/back-to-90-2000-le-2-ja
- nvier-maison-m
+DESCRIPTION:22 h – 4 h · Billets gratuits avant 23 h 30 épuisés. Bil
+ let à 10\,50 € avec un shot. https://shotgun.live/fr/events/back-to-9
+ 0-2000-le-2-janvier-maison-m
 BEGIN:VALARM
 TRIGGER:PT18H
 ACTION:DISPLAY

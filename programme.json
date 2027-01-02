@@ -22,8 +22,8 @@
    "lon": 4.8598
   }
  ],
- "version": 1798907057,
- "published": "2027-01-02T16:24:17+00:00",
+ "version": 1798912869,
+ "published": "2027-01-02T18:01:09+00:00",
  "events": [
   {
    "date": "2026-12-29",
@@ -816,11 +816,11 @@
    "date": "2027-01-02",
    "club": 11,
    "title": "Back to 90/2000 + karaoké",
-   "info": "22 h – 4 h · Quota gratuit avant 23 h 30 pour les abonnés Shotgun et newsletter ayant accepté les notifications. Sinon 10,50 € avec un shot.",
+   "info": "22 h – 4 h · Billets gratuits avant 23 h 30 épuisés. Billet à 10,50 € avec un shot.",
    "url": "https://shotgun.live/fr/events/back-to-90-2000-le-2-janvier-maison-m",
    "source": "Shotgun",
    "ig": "",
-   "price": 0,
+   "price": 10.5,
    "tags": [
     "Années 90/2000",
     "Pop",
@@ -831,10 +831,10 @@
    ],
    "status": "club",
    "checked": "2027-01-02",
-   "free": "Gratuit avant 23 h 30",
+   "free": "",
    "video": "https://assets.shotgun.live/video/upload/c_fit,ar_16:9,w_854,ac_none,br_2500000,du_30,f_mp4,q_auto:good/production/artworks/A._Cover_-_2janv_1_nx1fpd.mov",
    "art": "affiches/2027-01-02-11-6c67e938.jpg",
-   "changed": "2026-12-28",
+   "changed": "2027-01-02",
    "dim": [
     1200,
     675
@@ -844,14 +844,14 @@
    "date": "2027-01-02",
    "club": 12,
    "title": "Ady Boy Birthday",
-   "info": "23 h 30 – 6 h 30 · DJ Boxxi, DJ Kopp, DJ Lucss, MC Davis Mill · Live. 30 entrées gratuites avant 1 h pour les abonnés Shotgun, de nouveau disponibles. Sinon 5 €, puis 8 € et 12 €.",
+   "info": "23 h 30 – 6 h 30 · DJ Boxxi, DJ Kopp, DJ Lucss, MC Davis Mill · Live. Les 30 entrées gratuites sont épuisées. Billet à 5 €, puis 8 € et 12 €.",
    "tags": [
     "Afrobeat",
     "Afro",
     "Bouyon",
     "Shatta"
    ],
-   "price": 0,
+   "price": 5,
    "offer": "",
    "url": "https://shotgun.live/fr/events/full-commercial-sound-5",
    "source": "Shotgun",
@@ -863,7 +863,7 @@
     675
    ],
    "changed": "2027-01-02",
-   "free": "Gratuit avant 1 h"
+   "free": ""
   },
   {
    "date": "2027-01-02",
@@ -1226,11 +1226,12 @@
    "status": "club",
    "checked": "2027-01-02",
    "art": "affiches/2027-01-08-2-5d494af7.jpg",
-   "changed": "2026-12-28",
+   "changed": "2027-01-02",
    "dim": [
     1200,
     675
-   ]
+   ],
+   "ig": "https://www.instagram.com/lovegen.fr/reel/Dhqfw9cNdhb/"
   },
   {
    "date": "2027-01-08",
@@ -2088,6 +2089,24 @@
   },
   {
    "date": "2027-01-29",
+   "club": 2,
+   "checked": "2027-01-02",
+   "title": "Miami Vice",
+   "info": "23 h 30 – 6 h · Ambiance Miami et Los Santos. Billets pas encore en vente.",
+   "tags": [],
+   "price": null,
+   "url": "https://shotgun.live/fr/events/miami-vice-at-azar-club",
+   "source": "Shotgun",
+   "status": "club",
+   "art": "affiches/2027-01-29-2-f88948b6.jpg",
+   "dim": [
+    1200,
+    600
+   ],
+   "changed": "2027-01-02"
+  },
+  {
+   "date": "2027-01-29",
    "club": 5,
    "title": "Monochromi #22 · Cera Khin",
    "info": "23 h 30 – 6 h 30 · 14,99 € avant 0 h 30, puis 18,99 €.",
@@ -2382,10 +2401,7 @@
  "cal": true,
  "annonce": {
   "cles": [
-   "2027-01-06_22",
-   "2027-01-06_23",
-   "2027-01-07_14",
-   "2027-01-09_14"
+   "2027-01-29_2"
   ]
  }
 }
